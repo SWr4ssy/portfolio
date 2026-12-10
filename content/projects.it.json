@@ -63,6 +63,49 @@
           "Ho modellato il salotto della casa in Blender e l’ho importato in Unity.",
           "Ho creato i materiali di pavimento, pareti, soffitto e modanature, con mappe di colore, metallicità e normal map, e ho inserito la stanza nella scena di test."
         ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Tutti i muri della casa, porta e finestre",
+        "body": [
+          "Ho completato in Blender tutti i muri della casa, con le aperture già pronte per porte e finestre.",
+          "Ho modellato la porta d’ingresso e un modello di finestra pensato per essere riutilizzato in tutte le altre aperture, così la casa resta coerente e più leggera da gestire.",
+          "Ho sistemato l’UV dei muri scalandola in modo uniforme: le texture avranno la stessa densità su ogni parete, senza stiramenti quando passerò al texturing."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/muri-esterno.png",
+            "alt": "Vista dall’alto in Blender della casa senza soffitto: muri esterni, aperture delle finestre e la porta in fondo.",
+            "width": 1043,
+            "height": 818,
+            "caption": "La struttura dei muri con le aperture per porte e finestre."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/muri-interno.png",
+            "alt": "Interno della casa in Blender con il pavimento a piastrelle, il battiscopa e un modello di finestra sulla parete.",
+            "width": 1472,
+            "height": 854,
+            "caption": "L’interno con il modello di finestra riutilizzabile."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/porta.png",
+            "alt": "Angolo della stanza in Blender con la porta d’ingresso modellata, cornice e maniglia.",
+            "width": 835,
+            "height": 688,
+            "caption": "La porta d’ingresso."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/uv-muri.png",
+            "alt": "Editor UV di Blender accanto alla vista 3D dei muri in Edit Mode, con le isole UV scalate in modo uniforme.",
+            "width": 1577,
+            "height": 953,
+            "caption": "L’UV dei muri scalata per una densità uniforme delle texture."
+          }
+        ]
       }
     ]
   },

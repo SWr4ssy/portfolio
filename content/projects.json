@@ -63,6 +63,49 @@
           "I modelled the living room of the house in Blender and imported it into Unity.",
           "I created the floor, wall, ceiling and moulding materials, with colour, metallic and normal maps, and placed the room in the test scene."
         ]
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Every wall of the house, plus door and windows",
+        "body": [
+          "I finished all the walls of the house in Blender, with the openings for doors and windows already in place.",
+          "I modelled the front door and a window model designed to be reused in every other opening, keeping the house consistent and lighter to manage.",
+          "I tidied up the wall UVs, scaling them evenly so textures will have the same density on every wall, with no stretching once I move on to texturing."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/muri-esterno.png",
+            "alt": "Top-down Blender view of the house without a ceiling: outer walls, window openings and the door at the back.",
+            "width": 1043,
+            "height": 818,
+            "caption": "The wall structure with openings for doors and windows."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/muri-interno.png",
+            "alt": "Interior of the house in Blender with the tiled floor, the skirting board and a window model on the wall.",
+            "width": 1472,
+            "height": 854,
+            "caption": "The interior with the reusable window model."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/porta.png",
+            "alt": "Corner of the room in Blender with the modelled front door, frame and handle.",
+            "width": 835,
+            "height": 688,
+            "caption": "The front door."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/uv-muri.png",
+            "alt": "Blender UV editor next to the 3D view of the walls in Edit Mode, with evenly scaled UV islands.",
+            "width": 1577,
+            "height": 953,
+            "caption": "Wall UVs scaled for an even texture density."
+          }
+        ]
       }
     ]
   },
