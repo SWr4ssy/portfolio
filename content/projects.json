@@ -57,7 +57,8 @@
         "label": "Availability",
         "value": "Download on itch.io"
       }
-    ]
+    ],
+    "preview": "assets/hero/how-it-ends-gameplay.mp4"
   },
   {
     "slug": "star-race",

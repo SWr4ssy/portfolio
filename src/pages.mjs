@@ -1,6 +1,6 @@
 import { createMedia } from './media.mjs';
 import { pageUrl } from './urls.mjs';
-import { createHeroMedia } from './hero-media.mjs?v=restyle-7';
+import { createHeroMedia } from './hero-media.mjs?v=restyle-10';
 
 function el(doc, tag, text, className) {
   const node = doc.createElement(tag);
@@ -72,10 +72,10 @@ function tagList(doc, tags, className = 'tag-list') {
   return list;
 }
 
-function coverImage(doc, project, ui, baseUrl, eager = false) {
+function coverImage(doc, project, ui, baseUrl, eager = false, usePreview = false) {
   const item = project.media?.find(entry => entry.kind === 'image');
-  if (!item) {
-    const clip = project.media?.find(entry => entry.kind === 'video');
+  if (!item || (usePreview && project.preview)) {
+    const clip = usePreview && project.preview ? { src: project.preview } : project.media?.find(entry => entry.kind === 'video');
     if (!clip) return null;
     const video = el(doc, 'video');
     video.setAttribute('aria-hidden', 'true');
@@ -91,6 +91,7 @@ function coverImage(doc, project, ui, baseUrl, eager = false) {
     video.playsInline = true;
     video.setAttribute('playsinline', '');
     video.preload = 'metadata';
+    if (item) video.poster = new URL(item.src, baseUrl).href;
     video.src = new URL(clip.src, baseUrl).href;
     return video;
   }
@@ -216,7 +217,7 @@ function projectCard(doc, project, ui, baseUrl, locale, index) {
   const media = link(doc, href, undefined, 'project-card__media');
   media.setAttribute('tabindex', '-1');
   media.setAttribute('aria-hidden', 'true');
-  const image = coverImage(doc, project, ui, baseUrl);
+  const image = coverImage(doc, project, ui, baseUrl, false, true);
   if (image) media.append(image);
   media.append(el(doc, 'span', String(index + 1).padStart(2, '0'), 'project-card__index'));
   card.append(media);
@@ -378,7 +379,7 @@ function workPage(doc, main, site, baseUrl, locale) {
     const media = link(doc, href, undefined, 'work-row__media');
     media.setAttribute('tabindex', '-1');
     media.setAttribute('aria-hidden', 'true');
-    const image = coverImage(doc, project, ui, baseUrl, index === 0);
+    const image = coverImage(doc, project, ui, baseUrl, index === 0, true);
     if (image) media.append(image);
     row.append(media);
     const body = el(doc, 'div', undefined, 'work-row__body');
@@ -492,6 +493,28 @@ function homePage(doc, main, site, route, baseUrl, locale) {
   copy.append(actions);
   hero.append(copy);
   hero.append(createHeroMedia(doc, ui, baseUrl).element);
+  const reelItems = Array.isArray(projects) ? projects.filter(project => project.media?.some(entry => entry.kind === 'image')) : [];
+  if (reelItems.length) {
+    const reel = el(doc, 'nav', undefined, 'hero-reel');
+    reel.setAttribute('aria-label', ui.featuredWork);
+    const head = el(doc, 'p', undefined, 'hero-reel__head');
+    head.append(el(doc, 'span', String(reelItems.length).padStart(2, '0'), 'hero-reel__count'), el(doc, 'span', ui.heroReel));
+    reel.append(head);
+    const list = el(doc, 'ul', undefined, 'hero-reel__list');
+    reelItems.forEach((project, index) => {
+      const item = el(doc, 'li');
+      const anchor = link(doc, pageUrl('project', project.slug, baseUrl, locale), undefined, 'hero-reel__item');
+      const thumb = coverImage(doc, project, ui, baseUrl);
+      if (thumb) { thumb.alt = ''; anchor.append(thumb); }
+      const label = el(doc, 'span', undefined, 'hero-reel__label');
+      label.append(el(doc, 'span', String(index + 1).padStart(2, '0'), 'hero-reel__index'), el(doc, 'span', project.title));
+      anchor.append(label);
+      item.append(anchor);
+      list.append(item);
+    });
+    reel.append(list);
+    hero.append(reel);
+  }
   main.append(hero);
 
   if (profile?.highlights?.length) main.append(stats(doc, profile.highlights));

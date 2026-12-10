@@ -86,6 +86,7 @@ export const DEFAULT_UI = Object.freeze({
   levelsTitle: 'Level design in Unreal',
   levelsIntro: 'Levels and environment studies built in Unreal Engine.',
   levelBadge: 'Level design',
+  heroReel: 'selected works',
 });
 
 function record(value, label, required, optional = []) {
@@ -197,7 +198,7 @@ export function validateProjects(value) {
   const slugs = new Set();
   return value.map((project, index) => {
     const path = `projects[${index}]`;
-    record(project, path, ['slug', 'template', 'title', 'classification', 'summary', 'overview'], ['interaction', 'rationale', 'contributions', 'media', 'gameUrl', 'role', 'tags', 'facts']);
+    record(project, path, ['slug', 'template', 'title', 'classification', 'summary', 'overview'], ['interaction', 'rationale', 'contributions', 'media', 'gameUrl', 'role', 'tags', 'facts', 'preview']);
     if (typeof project.slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.slug)) throw new Error(`${path}.slug is invalid`);
     if (slugs.has(project.slug)) throw new Error(`duplicate project slug: ${project.slug}`);
     slugs.add(project.slug);
@@ -221,7 +222,12 @@ export function validateProjects(value) {
     const role = Object.hasOwn(project, 'role') ? nonblank(project.role, `${path}.role`) : null;
     const tags = Object.hasOwn(project, 'tags') ? stringArray(project.tags, `${path}.tags`) : [];
     const facts = Object.hasOwn(project, 'facts') ? pairs(project.facts, `${path}.facts`, ['label', 'value']) : [];
-    return { slug: project.slug, template: project.template, title: project.title, classification: project.classification, summary: project.summary, overview, interaction, rationale, contributions, media, gameUrl, role, tags, facts };
+    let preview = null;
+    if (Object.hasOwn(project, 'preview')) {
+      if (assetUrl(project.preview, 'video') === null) throw new Error(`${path}.preview must be a valid video asset URL`);
+      preview = project.preview;
+    }
+    return { slug: project.slug, template: project.template, title: project.title, classification: project.classification, summary: project.summary, overview, interaction, rationale, contributions, media, gameUrl, role, tags, facts, preview };
   });
 }
 

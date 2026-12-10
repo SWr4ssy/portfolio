@@ -3,7 +3,7 @@ const handles = new WeakMap();
 export function createHeroMedia(doc, ui, baseUrl) {
   const element = doc.createElement('div');
   element.className = 'hero-media';
-  element.style.backgroundImage = `url("${new URL('assets/projects/how-it-ends/cover.png', baseUrl).href}")`;
+  element.style.backgroundImage = `url("${new URL('assets/hero/fox-poster.jpg', baseUrl).href}")`;
   const video = doc.createElement('video');
   video.className = 'hero-media__video';
   video.setAttribute('aria-hidden', 'true');
@@ -12,7 +12,7 @@ export function createHeroMedia(doc, ui, baseUrl) {
   video.loop = true;
   video.playsInline = true;
   video.preload = 'none';
-  video.poster = new URL('assets/projects/how-it-ends/cover.png', baseUrl).href;
+  video.poster = new URL('assets/hero/fox-poster.jpg', baseUrl).href;
   const button = doc.createElement('button');
   button.className = 'hero-media__toggle';
   button.type = 'button';
@@ -39,7 +39,7 @@ function mount(element) {
   const attempt = (manual = false) => {
     if (!state.mounted || state.disposed || (state.reduced && !manual) || state.pausedByUser || state.failed) return;
     const generation = ++state.generation;
-    if (!video.hasAttribute('src')) video.src = new URL('assets/hero/how-it-ends-gameplay.mp4', baseUrl).href;
+    if (!video.hasAttribute('src')) video.src = new URL('assets/hero/fox-banner.mp4', baseUrl).href;
     try {
       const result = video.play();
        if (result?.then) result.then(() => {
