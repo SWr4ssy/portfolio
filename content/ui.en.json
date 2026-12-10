@@ -84,5 +84,14 @@
   "levelsTitle": "Level design & environments",
   "levelsIntro": "Levels and environments built in Unreal Engine, Unity and Photoshop, with a focus on light, atmosphere and composition.",
   "levelBadge": "Level design & environments",
-  "heroReel": "selected works"
+  "heroReel": "selected works",
+  "devlogTitle": "Devlog",
+  "devlogIntro": "Every step forward, newest first.",
+  "devlogRead": "Read the devlog",
+  "devlogLatest": "Latest update",
+  "devlogCount": "updates",
+  "devlogEntry": "Update",
+  "inDevelopmentTitle": "Work in progress",
+  "inDevelopmentIntro": "The game I am working on right now, documented step by step.",
+  "navDevlog": "Devlog"
 }

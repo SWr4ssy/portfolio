@@ -1,5 +1,72 @@
 [
   {
+    "slug": "abscission",
+    "template": false,
+    "title": "Abscission",
+    "classification": "in-development",
+    "status": "In sviluppo",
+    "summary": "Il mio progetto personale più ambizioso, in sviluppo in Unity 6. Ne racconto la crescita passo dopo passo in questo diario.",
+    "overview": [
+      "Abscission è il gioco a cui sto lavorando adesso come progetto personale: ne curo il design, gli ambienti e la programmazione in C#.",
+      "Ho scelto di raccontarne lo sviluppo in un diario pubblico: ogni passo avanti viene aggiunto qui sotto, con quello che ho fatto e cosa ho imparato."
+    ],
+    "role": "Progetto personale · Design, ambienti e sviluppo",
+    "tags": [
+      "Progetto personale",
+      "Unity 6",
+      "C#"
+    ],
+    "facts": [
+      {
+        "label": "Motore",
+        "value": "Unity 6"
+      },
+      {
+        "label": "Linguaggio",
+        "value": "C#"
+      },
+      {
+        "label": "Stato",
+        "value": "In sviluppo"
+      },
+      {
+        "label": "Inizio",
+        "value": "Novembre 2026"
+      }
+    ],
+    "contributions": [
+      "Progettazione del gioco e delle meccaniche.",
+      "Modellazione degli interni della casa in Blender e creazione dei materiali.",
+      "Programmazione in C# del sistema di interazione."
+    ],
+    "devlog": [
+      {
+        "date": "2026-11-11",
+        "title": "Si parte: setup del progetto",
+        "body": [
+          "Ho creato il progetto in Unity 6 e impostato la struttura di base: cartelle, nuovo Input System e repository su GitHub per tenere traccia di ogni modifica.",
+          "Ho importato anche una prima libreria di suoni di passi su legno, che userò per il movimento del giocatore."
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "title": "Una scena dedicata ai test",
+        "body": [
+          "Ho preparato una scena apposta (Test_Mechanic) dove provo le meccaniche una alla volta, prima di portarle nel livello vero.",
+          "Primo sistema di interazione in C#: dalla telecamera del giocatore parte un raggio che riconosce gli oggetti interattivi entro una certa distanza."
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Il salotto prende forma",
+        "body": [
+          "Ho modellato il salotto della casa in Blender e l’ho importato in Unity.",
+          "Ho creato i materiali di pavimento, pareti, soffitto e modanature, con mappe di colore, metallicità e normal map, e ho inserito la stanza nella scena di test."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "how-it-ends",
     "template": false,
     "title": "How it Ends",

@@ -1,6 +1,6 @@
 import { createMedia } from './media.mjs';
 import { pageUrl } from './urls.mjs';
-import { createHeroMedia } from './hero-media.mjs?v=restyle-10';
+import { createHeroMedia } from './hero-media.mjs?v=restyle-12';
 
 function el(doc, tag, text, className) {
   const node = doc.createElement(tag);
@@ -72,6 +72,69 @@ function tagList(doc, tags, className = 'tag-list') {
   return list;
 }
 
+function formatDate(value, locale, options = { day: 'numeric', month: 'long', year: 'numeric' }) {
+  return new Intl.DateTimeFormat(locale === 'en' ? 'en-GB' : 'it-IT', { ...options, timeZone: 'UTC' }).format(new Date(`${value}T12:00:00Z`));
+}
+
+function statusPill(doc, text) {
+  const pill = el(doc, 'span', undefined, 'status-pill');
+  pill.append(el(doc, 'span', undefined, 'status-pill__dot'), el(doc, 'span', text));
+  return pill;
+}
+
+function devlogProject(projects) {
+  return Array.isArray(projects) ? projects.find(project => project.classification === 'in-development' && project.devlog?.length) ?? null : null;
+}
+
+function devlogSection(doc, project, ui, baseUrl, locale) {
+  const block = section(doc, 'devlog', ui.devlogTitle, 'detail-section devlog');
+  block.append(el(doc, 'p', ui.devlogIntro, 'devlog__intro'));
+  const list = el(doc, 'ol', undefined, 'devlog__list');
+  project.devlog.forEach((entry, index) => {
+    const item = el(doc, 'li', undefined, 'devlog-entry');
+    item.id = `log-${entry.date}`;
+    const meta = el(doc, 'div', undefined, 'devlog-entry__meta');
+    const time = el(doc, 'time', formatDate(entry.date, locale));
+    time.dateTime = entry.date;
+    meta.append(el(doc, 'span', `${ui.devlogEntry} ${String(project.devlog.length - index).padStart(2, '0')}`, 'devlog-entry__number'), time);
+    item.append(meta, el(doc, 'h3', entry.title));
+    paragraphList(doc, item, entry.body);
+    if (entry.media.length) {
+      const gallery = el(doc, 'div', undefined, 'devlog-entry__media');
+      for (const media of entry.media) gallery.append(createMedia(doc, media, ui, baseUrl));
+      item.append(gallery);
+    }
+    list.append(item);
+  });
+  block.append(list);
+  return block;
+}
+
+function devlogSpotlight(doc, project, ui, baseUrl, locale) {
+  const href = pageUrl('project', project.slug, baseUrl, locale);
+  const latest = project.devlog[0];
+  const block = el(doc, 'section', undefined, 'spotlight');
+  const cover = coverImage(doc, project, ui, baseUrl, false, true);
+  if (cover) { cover.classList.add('spotlight__bg'); if (cover.tagName === 'IMG') cover.alt = ''; block.append(cover); }
+  else block.append(el(doc, 'span', project.title, 'spotlight__watermark'));
+  const copy = el(doc, 'div', undefined, 'spotlight__copy');
+  const kicker = el(doc, 'div', undefined, 'spotlight__kicker');
+  kicker.append(statusPill(doc, project.status ?? ui.inDevelopmentTitle), el(doc, 'span', ui.inDevelopmentTitle, 'eyebrow'));
+  copy.append(kicker, el(doc, 'h2', project.title), el(doc, 'p', project.summary, 'lede'));
+  const count = el(doc, 'p', undefined, 'spotlight__count');
+  count.append(el(doc, 'strong', String(project.devlog.length).padStart(2, '0')), el(doc, 'span', ui.devlogCount));
+  copy.append(count);
+  const actions = el(doc, 'div', undefined, 'actions');
+  actions.append(button(doc, `${href}#devlog`, ui.devlogRead), button(doc, href, ui.viewProject, 'ghost'));
+  copy.append(actions);
+  const card = link(doc, `${href}#log-${latest.date}`, undefined, 'spotlight__latest');
+  const time = el(doc, 'time', formatDate(latest.date, locale));
+  time.dateTime = latest.date;
+  card.append(el(doc, 'span', ui.devlogLatest, 'eyebrow'), time, el(doc, 'strong', latest.title), el(doc, 'span', latest.body[0], 'spotlight__excerpt'), el(doc, 'span', `${ui.devlogRead} →`, 'arrow-link'));
+  block.append(copy, card);
+  return block;
+}
+
 function coverImage(doc, project, ui, baseUrl, eager = false, usePreview = false) {
   const item = project.media?.find(entry => entry.kind === 'image');
   if (!item || (usePreview && project.preview)) {
@@ -127,7 +190,7 @@ function brand(doc, ui, profile, href) {
   return anchor;
 }
 
-function makeShell(doc, ui, profile, route, baseUrl, locale, hash) {
+function makeShell(doc, ui, profile, route, baseUrl, locale, hash, projects = null) {
   const fragment = doc.createDocumentFragment();
   const skip = link(doc, '#main-content', ui.skip);
   skip.className = 'skip-link';
@@ -138,9 +201,13 @@ function makeShell(doc, ui, profile, route, baseUrl, locale, hash) {
   inner.append(brand(doc, ui, profile, pageUrl('home', null, baseUrl, locale)));
   const nav = el(doc, 'nav', undefined, 'site-nav');
   nav.setAttribute('aria-label', ui.siteTitle);
-  const activePage = route?.kind === 'project' ? 'work' : route?.kind;
-  for (const page of ['work', 'about']) {
-    const anchor = link(doc, pageUrl(page, null, baseUrl, locale), ui[page === 'work' ? 'navWork' : 'aboutTitle']);
+  const diary = devlogProject(projects);
+  const activePage = route?.kind === 'project' ? (diary && route.slug === diary.slug ? 'devlog' : 'work') : route?.kind;
+  const navItems = [['work', pageUrl('work', null, baseUrl, locale), ui.navWork]];
+  if (diary) navItems.push(['devlog', `${pageUrl('project', diary.slug, baseUrl, locale)}#devlog`, ui.navDevlog]);
+  navItems.push(['about', pageUrl('about', null, baseUrl, locale), ui.aboutTitle]);
+  for (const [page, href, label] of navItems) {
+    const anchor = link(doc, href, label);
     if (activePage === page) anchor.setAttribute('aria-current', 'page');
     nav.append(anchor);
   }
@@ -280,12 +347,14 @@ function projectPage(doc, main, site, route, baseUrl, locale) {
 
   const hero = el(doc, 'header', undefined, 'project-hero');
   hero.append(back());
+  if (project.status) hero.append(statusPill(doc, project.status));
   if (project.tags?.length) hero.append(tagList(doc, project.tags));
   hero.append(el(doc, 'h1', project.title));
   hero.append(el(doc, 'p', project.summary, 'lede'));
   const heroActions = el(doc, 'div', undefined, 'actions');
   const play = gameLink(doc, project, ui);
   if (play) heroActions.append(play);
+  if (project.devlog?.length) heroActions.append(button(doc, '#devlog', ui.devlogRead));
   heroActions.append(button(doc, '#contributions', ui.contributions, 'ghost'));
   hero.append(heroActions);
   main.append(hero);
@@ -306,6 +375,7 @@ function projectPage(doc, main, site, route, baseUrl, locale) {
   const overview = section(doc, 'overview', ui.overview, 'detail-section');
   paragraphList(doc, overview, project.overview);
   content.append(overview);
+  if (project.devlog?.length) content.append(devlogSection(doc, project, ui, baseUrl, locale));
   if (project.interaction?.length) {
     const interaction = section(doc, 'interaction', ui.interaction, 'detail-section');
     paragraphList(doc, interaction, project.interaction);
@@ -337,6 +407,10 @@ function projectPage(doc, main, site, route, baseUrl, locale) {
   card.append(el(doc, 'h2', ui.projectFacts, 'aside-card__title'));
   if (project.facts?.length) card.append(factsList(doc, project.facts));
   else if (project.role) card.append(factsList(doc, [{ label: ui.myRole, value: project.role }]));
+  if (project.devlog?.length) {
+    card.append(factsList(doc, [{ label: ui.devlogLatest, value: formatDate(project.devlog[0].date, locale) }, { label: ui.devlogTitle, value: `${project.devlog.length} ${ui.devlogCount}` }]));
+    const read = button(doc, '#devlog', ui.devlogRead, 'ghost'); read.classList.add('btn--block'); card.append(read);
+  }
   const asidePlay = gameLink(doc, project, ui);
   if (asidePlay) { asidePlay.classList.add('btn--block'); card.append(asidePlay); }
   aside.append(card);
@@ -365,12 +439,14 @@ function workPage(doc, main, site, baseUrl, locale) {
   }
   if (projects.length === 0) { main.append(el(doc, 'p', ui.projectsEmpty)); return; }
   const groups = [
-    [ui.gamesTitle, null, projects.filter(project => project.classification !== 'level-design')],
+    [ui.inDevelopmentTitle, ui.inDevelopmentIntro, projects.filter(project => project.classification === 'in-development')],
+    [ui.gamesTitle, null, projects.filter(project => ['released-game', 'fictional-concept'].includes(project.classification))],
     [ui.levelsTitle, ui.levelsIntro, projects.filter(project => project.classification === 'level-design')],
   ].filter(group => group[2].length);
   for (const [groupTitle, groupIntro, items] of groups) {
   const group = el(doc, 'section', undefined, 'work-group');
   if (groupTitle === ui.levelsTitle) group.id = 'levels';
+  if (groupTitle === ui.inDevelopmentTitle) group.id = 'in-progress';
   if (groups.length > 1) group.append(sectionHead(doc, null, groupTitle, groupIntro));
   const list = el(doc, 'div', undefined, 'work-list');
   items.forEach((project, index) => {
@@ -518,6 +594,8 @@ function homePage(doc, main, site, route, baseUrl, locale) {
   main.append(hero);
 
   if (profile?.highlights?.length) main.append(stats(doc, profile.highlights));
+  const diary = devlogProject(projects);
+  if (diary) main.append(devlogSpotlight(doc, diary, ui, baseUrl, locale));
 
   const featured = el(doc, 'section', undefined, 'featured-work');
   featured.append(sectionHead(doc, ui.heroEyebrow, ui.featuredWork, ui.workIntro, arrowLink(doc, pageUrl('work', null, baseUrl, locale), ui.allProjects)));
@@ -527,7 +605,7 @@ function homePage(doc, main, site, route, baseUrl, locale) {
   } else if (projects.length === 0) featured.append(el(doc, 'p', ui.projectsEmpty));
   else {
     const grid = el(doc, 'div', undefined, 'project-grid');
-    projects.filter(project => project.classification !== 'level-design').slice(0, 3).forEach((project, index) => {
+    projects.filter(project => ['released-game', 'fictional-concept'].includes(project.classification)).slice(0, 3).forEach((project, index) => {
       const card = projectCard(doc, project, ui, baseUrl, locale, index);
       if (index === 0) card.classList.add('lead');
       grid.append(card);
@@ -557,7 +635,7 @@ function homePage(doc, main, site, route, baseUrl, locale) {
 
 export function createPage(doc, site, route, baseUrl, locale = 'it', hash = '') {
   const { profile, ui } = site;
-  const { fragment, main } = makeShell(doc, ui, profile, route, baseUrl, locale, hash);
+  const { fragment, main } = makeShell(doc, ui, profile, route, baseUrl, locale, hash, site.projects);
   main.classList.add(`page--${route?.kind ?? 'home'}`);
   if (route?.kind === 'project') projectPage(doc, main, site, route, baseUrl, locale);
   else if (route?.kind === 'work') workPage(doc, main, site, baseUrl, locale);

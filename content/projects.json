@@ -1,5 +1,72 @@
 [
   {
+    "slug": "abscission",
+    "template": false,
+    "title": "Abscission",
+    "classification": "in-development",
+    "status": "In development",
+    "summary": "My most ambitious personal project, in development in Unity 6. I document its progress step by step in this devlog.",
+    "overview": [
+      "Abscission is the game I am working on right now as a personal project: I handle its design, environments and C# programming.",
+      "I chose to document development in a public devlog: every step forward is added below, with what I did and what I learned."
+    ],
+    "role": "Personal project · Design, environments and development",
+    "tags": [
+      "Personal project",
+      "Unity 6",
+      "C#"
+    ],
+    "facts": [
+      {
+        "label": "Engine",
+        "value": "Unity 6"
+      },
+      {
+        "label": "Language",
+        "value": "C#"
+      },
+      {
+        "label": "Status",
+        "value": "In development"
+      },
+      {
+        "label": "Started",
+        "value": "November 2026"
+      }
+    ],
+    "contributions": [
+      "Game and mechanics design.",
+      "Modelling the house interiors in Blender and creating the materials.",
+      "C# programming of the interaction system."
+    ],
+    "devlog": [
+      {
+        "date": "2026-11-11",
+        "title": "Kick-off: project setup",
+        "body": [
+          "I created the project in Unity 6 and set up the basics: folder structure, the new Input System and a GitHub repository to track every change.",
+          "I also imported a first library of footsteps on wood, which I will use for player movement."
+        ]
+      },
+      {
+        "date": "2026-11-12",
+        "title": "A dedicated test scene",
+        "body": [
+          "I built a dedicated scene (Test_Mechanic) where I try mechanics one at a time before moving them into the real level.",
+          "First interaction system in C#: a ray cast from the player camera detects interactive objects within a set distance."
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "title": "The living room takes shape",
+        "body": [
+          "I modelled the living room of the house in Blender and imported it into Unity.",
+          "I created the floor, wall, ceiling and moulding materials, with colour, metallic and normal maps, and placed the room in the test scene."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "how-it-ends",
     "template": false,
     "title": "How it Ends",

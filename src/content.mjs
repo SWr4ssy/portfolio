@@ -87,6 +87,15 @@ export const DEFAULT_UI = Object.freeze({
   levelsIntro: 'Levels and environment studies built in Unreal Engine.',
   levelBadge: 'Level design',
   heroReel: 'selected works',
+  devlogTitle: 'Devlog',
+  devlogIntro: 'Every step forward, newest first.',
+  devlogRead: 'Read the devlog',
+  devlogLatest: 'Latest update',
+  devlogCount: 'updates',
+  devlogEntry: 'Update',
+  inDevelopmentTitle: 'Work in progress',
+  inDevelopmentIntro: 'The game I am working on right now, documented step by step.',
+  navDevlog: 'Devlog',
 });
 
 function record(value, label, required, optional = []) {
@@ -193,18 +202,33 @@ export function validateProfile(value) {
   return { template: value.template, name: value.name, nickname: value.nickname, role: value.role, intro: value.intro, about, skills, links, highlights, disciplines, education };
 }
 
+function validateDevlog(value, label) {
+  if (!Array.isArray(value)) throw new Error(`${label} must be an array`);
+  return value.map((entry, index) => {
+    const path = `${label}[${index}]`;
+    record(entry, path, ['date', 'title', 'body'], ['media']);
+    if (typeof entry.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(entry.date) || Number.isNaN(Date.parse(`${entry.date}T12:00:00Z`))) throw new Error(`${path}.date must be YYYY-MM-DD`);
+    return {
+      date: entry.date,
+      title: nonblank(entry.title, `${path}.title`),
+      body: stringArray(entry.body, `${path}.body`, true),
+      media: Object.hasOwn(entry, 'media') ? validateMedia(entry.media, `${path}.media`) : [],
+    };
+  }).sort((a, b) => b.date.localeCompare(a.date));
+}
+
 export function validateProjects(value) {
   if (!Array.isArray(value)) throw new Error('projects must be an array');
   const slugs = new Set();
   return value.map((project, index) => {
     const path = `projects[${index}]`;
-    record(project, path, ['slug', 'template', 'title', 'classification', 'summary', 'overview'], ['interaction', 'rationale', 'contributions', 'media', 'gameUrl', 'role', 'tags', 'facts', 'preview']);
+    record(project, path, ['slug', 'template', 'title', 'classification', 'summary', 'overview'], ['interaction', 'rationale', 'contributions', 'media', 'gameUrl', 'role', 'tags', 'facts', 'preview', 'status', 'devlog']);
     if (typeof project.slug !== 'string' || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.slug)) throw new Error(`${path}.slug is invalid`);
     if (slugs.has(project.slug)) throw new Error(`duplicate project slug: ${project.slug}`);
     slugs.add(project.slug);
     if (typeof project.template !== 'boolean') throw new Error(`${path}.template must be a boolean`);
     nonblank(project.title, `${path}.title`);
-    if (!['fictional-concept', 'released-game', 'level-design'].includes(project.classification)) throw new Error(`${path}.classification is invalid`);
+    if (!['fictional-concept', 'released-game', 'level-design', 'in-development'].includes(project.classification)) throw new Error(`${path}.classification is invalid`);
     nonblank(project.summary, `${path}.summary`);
     const overview = stringArray(project.overview, `${path}.overview`, true);
     const fictional = project.classification === 'fictional-concept';
@@ -227,7 +251,9 @@ export function validateProjects(value) {
       if (assetUrl(project.preview, 'video') === null) throw new Error(`${path}.preview must be a valid video asset URL`);
       preview = project.preview;
     }
-    return { slug: project.slug, template: project.template, title: project.title, classification: project.classification, summary: project.summary, overview, interaction, rationale, contributions, media, gameUrl, role, tags, facts, preview };
+    const status = Object.hasOwn(project, 'status') ? nonblank(project.status, `${path}.status`) : null;
+    const devlog = Object.hasOwn(project, 'devlog') ? validateDevlog(project.devlog, `${path}.devlog`) : [];
+    return { slug: project.slug, template: project.template, title: project.title, classification: project.classification, summary: project.summary, overview, interaction, rationale, contributions, media, gameUrl, role, tags, facts, preview, status, devlog };
   });
 }
 

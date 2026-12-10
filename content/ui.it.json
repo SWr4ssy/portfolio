@@ -86,5 +86,14 @@
   "levelsTitle": "Level design e ambienti",
   "levelsIntro": "Livelli e ambienti realizzati in Unreal Engine, Unity e Photoshop, con particolare cura per luce, atmosfera e composizione.",
   "levelBadge": "Level design & ambienti",
-  "heroReel": "lavori selezionati"
+  "heroReel": "lavori selezionati",
+  "devlogTitle": "Diario di sviluppo",
+  "devlogIntro": "Ogni passo avanti del progetto, dal più recente.",
+  "devlogRead": "Leggi il diario",
+  "devlogLatest": "Ultimo aggiornamento",
+  "devlogCount": "aggiornamenti",
+  "devlogEntry": "Aggiornamento",
+  "inDevelopmentTitle": "Progetto in corso",
+  "inDevelopmentIntro": "Il gioco su cui sto lavorando adesso, raccontato passo dopo passo.",
+  "navDevlog": "Diario"
 }
