@@ -1,6 +1,6 @@
 import { createMedia } from './media.mjs';
 import { pageUrl } from './urls.mjs';
-import { createHeroMedia } from './hero-media.mjs?v=restyle-5';
+import { createHeroMedia } from './hero-media.mjs?v=restyle-7';
 
 function el(doc, tag, text, className) {
   const node = doc.createElement(tag);
@@ -74,7 +74,26 @@ function tagList(doc, tags, className = 'tag-list') {
 
 function coverImage(doc, project, ui, baseUrl, eager = false) {
   const item = project.media?.find(entry => entry.kind === 'image');
-  if (!item) return null;
+  if (!item) {
+    const clip = project.media?.find(entry => entry.kind === 'video');
+    if (!clip) return null;
+    const video = el(doc, 'video');
+    video.setAttribute('aria-hidden', 'true');
+    video.muted = true;
+    video.loop = true;
+    video.setAttribute('muted', '');
+    video.setAttribute('loop', '');
+    if (!doc.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      video.setAttribute('autoplay', '');
+      video.autoplay = true;
+      video.addEventListener('loadeddata', () => { video.play?.()?.catch?.(() => {}); }, { once: true });
+    }
+    video.playsInline = true;
+    video.setAttribute('playsinline', '');
+    video.preload = 'metadata';
+    video.src = new URL(clip.src, baseUrl).href;
+    return video;
+  }
   const image = el(doc, 'img');
   image.alt = item.alt;
   image.width = item.width;
@@ -271,7 +290,7 @@ function projectPage(doc, main, site, route, baseUrl, locale) {
   main.append(hero);
 
   const cover = coverImage(doc, project, ui, baseUrl, true);
-  if (cover) {
+  if (cover && cover.tagName === 'IMG') {
     const frame = el(doc, 'div', undefined, 'project-cover');
     frame.append(cover);
     main.append(frame);
@@ -330,7 +349,7 @@ function projectPage(doc, main, site, route, baseUrl, locale) {
     text.append(el(doc, 'span', ui.nextProject, 'eyebrow'), el(doc, 'span', next.title, 'next-project__title'));
     nav.append(text, el(doc, 'span', '→', 'next-project__arrow'));
     const nextImage = coverImage(doc, next, ui, baseUrl);
-    if (nextImage) { nextImage.alt = ''; nextImage.className = 'next-project__bg'; nav.prepend(nextImage); }
+    if (nextImage?.tagName === 'IMG') { nextImage.alt = ''; nextImage.className = 'next-project__bg'; nav.prepend(nextImage); }
     main.append(nav);
   }
 }

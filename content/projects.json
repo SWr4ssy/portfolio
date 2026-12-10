@@ -298,5 +298,162 @@
         "caption": "The tower among the dunes, seen from the cave."
       }
     ]
+  },
+  {
+    "slug": "corridoi-unity",
+    "template": false,
+    "title": "Unity Corridors",
+    "classification": "level-design",
+    "summary": "Two corridor scenes built in Unity: one warm and lit, the other dark and oppressive. Environment, lighting and effects are all mine.",
+    "overview": [
+      "Two scenes built in Unity around the same theme: a domestic corridor that becomes an unsettling place.",
+      "In the first, the warm light of a wall lamp and a ceiling light leads the eye to the end of the corridor; in the second, near-absent lighting reveals only the paintings and a distant light, raising the tension."
+    ],
+    "contributions": [
+      "Building both scenes in Unity.",
+      "All scene lighting.",
+      "Visual effects and post-processing for atmosphere."
+    ],
+    "role": "Level Designer · Lighting & effects — solo work",
+    "tags": [
+      "Unity",
+      "Lighting",
+      "Horror"
+    ],
+    "facts": [
+      {
+        "label": "Engine",
+        "value": "Unity"
+      },
+      {
+        "label": "Role",
+        "value": "Environments, lighting and effects, solo"
+      },
+      {
+        "label": "Content",
+        "value": "Two corridor scenes"
+      },
+      {
+        "label": "Focus",
+        "value": "Lighting and tension"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/corridoi-unity/corridoio-illuminato.png",
+        "alt": "A corridor with striped wallpaper, a painting of a ship in a storm, red curtains and a lit wall lamp.",
+        "width": 688,
+        "height": 445,
+        "caption": "First scene: a corridor lit with warm light."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/corridoi-unity/corridoio-buio.png",
+        "alt": "A dark corridor with dim paintings on the walls and a single lamp lit at the far end.",
+        "width": 688,
+        "height": 445,
+        "caption": "Second scene: a nearly dark corridor."
+      }
+    ]
+  },
+  {
+    "slug": "scenario-2d",
+    "template": false,
+    "title": "2D Scene in the Style of Neversong",
+    "classification": "level-design",
+    "summary": "A 2D scene hand-drawn in Photoshop, recreating the style of Thomas Brush’s Neversong: a lone house among bushes and clouds at dusk.",
+    "overview": [
+      "A 2D style study: I hand-drew in Photoshop a scene inspired by Neversong, the game by Thomas Brush.",
+      "The goal was to reproduce its visual language — soft shapes, dark foreground silhouettes, warm light and a limited palette — and apply it to an original scene."
+    ],
+    "contributions": [
+      "Hand-drawing the whole scene in Photoshop.",
+      "Studying and recreating the reference visual style."
+    ],
+    "role": "2D Environment artist — solo work",
+    "tags": [
+      "Photoshop",
+      "2D",
+      "Style study"
+    ],
+    "facts": [
+      {
+        "label": "Software",
+        "value": "Photoshop"
+      },
+      {
+        "label": "Role",
+        "value": "The whole scene, solo"
+      },
+      {
+        "label": "Type",
+        "value": "Hand-drawn 2D scene"
+      },
+      {
+        "label": "Inspiration",
+        "value": "Neversong (Thomas Brush)"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/scenario-2d/casa.webp",
+        "alt": "A 2D illustration of a white house with a blue door among dark trees and bushes, under a cloudy sepia sky.",
+        "width": 1223,
+        "height": 588,
+        "caption": "The complete scene."
+      }
+    ]
+  },
+  {
+    "slug": "foresta-unreal",
+    "template": false,
+    "title": "Animated Forest",
+    "classification": "level-design",
+    "summary": "An environment painted in Photoshop and imported into Unreal Engine, where I animated trees and clouds and added particle effects.",
+    "overview": [
+      "A forest landscape painted in Photoshop and brought into Unreal Engine in layers to give the scene depth.",
+      "In Unreal I added small animations for the trees and clouds and some particle effects, turning a static illustration into a living environment."
+    ],
+    "contributions": [
+      "Painting the environment in Photoshop.",
+      "Importing it into Unreal Engine and composing the scene.",
+      "Tree and cloud animations and particle effects."
+    ],
+    "role": "Environment artist — solo work",
+    "tags": [
+      "Photoshop",
+      "Unreal Engine",
+      "Animation"
+    ],
+    "facts": [
+      {
+        "label": "Software",
+        "value": "Photoshop + Unreal Engine"
+      },
+      {
+        "label": "Role",
+        "value": "Painting, scene and animation, solo"
+      },
+      {
+        "label": "Type",
+        "value": "Animated 2D environment"
+      },
+      {
+        "label": "Focus",
+        "value": "Motion and particles"
+      }
+    ],
+    "media": [
+      {
+        "kind": "video",
+        "src": "assets/projects/foresta-unreal/foresta.mp4",
+        "title": "Animated Forest — environment video in Unreal Engine",
+        "width": 1920,
+        "height": 988,
+        "audio": "none"
+      }
+    ]
   }
 ]

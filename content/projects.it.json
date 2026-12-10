@@ -298,5 +298,162 @@
         "caption": "La torre tra le dune, vista dalla grotta."
       }
     ]
+  },
+  {
+    "slug": "corridoi-unity",
+    "template": false,
+    "title": "Corridoi in Unity",
+    "classification": "level-design",
+    "summary": "Due scenari di corridoio realizzati in Unity: uno caldo e illuminato, l’altro buio e opprimente. Ambiente, luci ed effetti sono tutti miei.",
+    "overview": [
+      "Due scenari costruiti in Unity attorno allo stesso tema: un corridoio domestico che diventa un luogo inquietante.",
+      "Nel primo la luce calda di un’applique e di una lampada a soffitto porta lo sguardo verso il fondo del corridoio; nel secondo l’illuminazione quasi assente lascia emergere solo i quadri e una luce lontana, aumentando la tensione."
+    ],
+    "contributions": [
+      "Costruzione dei due scenari in Unity.",
+      "Illuminazione completa delle scene.",
+      "Effetti visivi e post-processing per l’atmosfera."
+    ],
+    "role": "Level Designer · Luci ed effetti — lavoro individuale",
+    "tags": [
+      "Unity",
+      "Luci",
+      "Horror"
+    ],
+    "facts": [
+      {
+        "label": "Motore",
+        "value": "Unity"
+      },
+      {
+        "label": "Ruolo",
+        "value": "Ambienti, luci ed effetti, da solo"
+      },
+      {
+        "label": "Contenuto",
+        "value": "Due scenari di corridoio"
+      },
+      {
+        "label": "Focus",
+        "value": "Illuminazione e tensione"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/corridoi-unity/corridoio-illuminato.png",
+        "alt": "Corridoio con carta da parati a righe, un quadro di una nave nella tempesta, tende rosse e un’applique accesa.",
+        "width": 688,
+        "height": 445,
+        "caption": "Primo scenario: corridoio illuminato da luce calda."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/corridoi-unity/corridoio-buio.png",
+        "alt": "Corridoio buio con quadri scuri alle pareti e una sola lampada accesa in fondo.",
+        "width": 688,
+        "height": 445,
+        "caption": "Secondo scenario: corridoio quasi al buio."
+      }
+    ]
+  },
+  {
+    "slug": "scenario-2d",
+    "template": false,
+    "title": "Scenario 2D in stile Neversong",
+    "classification": "level-design",
+    "summary": "Scenario 2D disegnato a mano in Photoshop, replicando lo stile di Neversong di Thomas Brush: una casa isolata tra cespugli e nuvole al tramonto.",
+    "overview": [
+      "Studio di stile in 2D: ho disegnato a mano in Photoshop uno scenario ispirato a Neversong, il gioco di Thomas Brush.",
+      "L’obiettivo era riprodurne il linguaggio visivo — forme morbide, sagome scure in primo piano, luce calda e una palette ridotta — e applicarlo a uno scenario originale."
+    ],
+    "contributions": [
+      "Disegno a mano dell’intero scenario in Photoshop.",
+      "Studio e replica dello stile visivo di riferimento."
+    ],
+    "role": "Environment artist 2D — lavoro individuale",
+    "tags": [
+      "Photoshop",
+      "2D",
+      "Studio di stile"
+    ],
+    "facts": [
+      {
+        "label": "Software",
+        "value": "Photoshop"
+      },
+      {
+        "label": "Ruolo",
+        "value": "Tutto lo scenario, da solo"
+      },
+      {
+        "label": "Tipo",
+        "value": "Scenario 2D disegnato a mano"
+      },
+      {
+        "label": "Ispirazione",
+        "value": "Neversong (Thomas Brush)"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/scenario-2d/casa.webp",
+        "alt": "Illustrazione 2D di una casa bianca con porta blu tra alberi e cespugli scuri, sotto un cielo nuvoloso color seppia.",
+        "width": 1223,
+        "height": 588,
+        "caption": "Lo scenario completo."
+      }
+    ]
+  },
+  {
+    "slug": "foresta-unreal",
+    "template": false,
+    "title": "Foresta animata",
+    "classification": "level-design",
+    "summary": "Ambiente disegnato in Photoshop e importato in Unreal Engine, dove l’ho animato con alberi e nuvole in movimento e particellari.",
+    "overview": [
+      "Un paesaggio di foresta disegnato in Photoshop e portato in Unreal Engine a strati, per dare profondità alla scena.",
+      "In Unreal ho aggiunto piccole animazioni per alberi e nuvole e alcuni effetti particellari, trasformando un’illustrazione statica in un ambiente vivo."
+    ],
+    "contributions": [
+      "Disegno dell’ambiente in Photoshop.",
+      "Importazione in Unreal Engine e composizione della scena.",
+      "Animazioni di alberi e nuvole ed effetti particellari."
+    ],
+    "role": "Environment artist — lavoro individuale",
+    "tags": [
+      "Photoshop",
+      "Unreal Engine",
+      "Animazione"
+    ],
+    "facts": [
+      {
+        "label": "Software",
+        "value": "Photoshop + Unreal Engine"
+      },
+      {
+        "label": "Ruolo",
+        "value": "Disegno, scena e animazioni, da solo"
+      },
+      {
+        "label": "Tipo",
+        "value": "Ambiente 2D animato"
+      },
+      {
+        "label": "Focus",
+        "value": "Movimento e particellari"
+      }
+    ],
+    "media": [
+      {
+        "kind": "video",
+        "src": "assets/projects/foresta-unreal/foresta.mp4",
+        "title": "Foresta animata — video dell’ambiente in Unreal Engine",
+        "width": 1920,
+        "height": 988,
+        "audio": "none"
+      }
+    ]
   }
 ]
