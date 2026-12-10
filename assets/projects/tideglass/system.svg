@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Tideglass — living route system</title>
+  <desc>An abstract navigation system linking three luminous waypoints through two tidal regions and directional currents.</desc>
+  <rect width="1200" height="800" fill="#080f1b"/>
+  <rect x="96" y="112" width="1008" height="250" rx="30" fill="#123b6a" fill-opacity=".72" stroke="#f1f5ff" stroke-opacity=".25" stroke-width="2"/>
+  <rect x="96" y="438" width="1008" height="250" rx="30" fill="#123b6a" fill-opacity=".34" stroke="#f1f5ff" stroke-opacity=".25" stroke-width="2"/>
+  <path d="M126 194c124-77 210 65 335-3s213 58 332-4 205 52 282-2M126 230c124-77 210 65 335-3s213 58 332-4 205 52 282-2M126 266c124-77 210 65 335-3s213 58 332-4 205 52 282-2" fill="none" stroke="#f1f5ff" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M126 523c124-77 210 65 335-3s213 58 332-4 205 52 282-2M126 559c124-77 210 65 335-3s213 58 332-4 205 52 282-2M126 595c124-77 210 65 335-3s213 58 332-4 205 52 282-2" fill="none" stroke="#f1f5ff" stroke-opacity=".16" stroke-width="2"/>
+  <polyline points="188,400 382,400 496,288 704,288 818,400 1012,400" fill="none" stroke="#f1f5ff" stroke-opacity=".56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="188,400 382,400 496,512 704,512 818,400 1012,400" fill="none" stroke="#70b6ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M365 383l22 17-22 17M680 271l22 17-22 17M793 383l22 17-22 17M680 495l22 17-22 17" fill="none" stroke="#f1f5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="188" cy="400" r="35" fill="#080f1b" stroke="#f1f5ff" stroke-width="3"/><circle cx="188" cy="400" r="12" fill="#f1f5ff"/>
+  <circle cx="610" cy="288" r="35" fill="#080f1b" stroke="#f1f5ff" stroke-width="3"/><circle cx="610" cy="288" r="12" fill="#70b6ff"/>
+  <circle cx="1012" cy="400" r="35" fill="#080f1b" stroke="#f1f5ff" stroke-width="3"/><circle cx="1012" cy="400" r="12" fill="#f1f5ff"/>
+  <circle cx="610" cy="512" r="8" fill="#70b6ff"/>
+  <path d="M120 730h960" stroke="#f1f5ff" stroke-opacity=".2" stroke-width="2"/>
+</svg>

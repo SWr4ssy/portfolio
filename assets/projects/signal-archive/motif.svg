@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Signal Archive — layered motif</title>
+  <desc>Offset archive trays hold pale evidence sheets while blue signal paths thread between their layers.</desc>
+  <rect width="1200" height="800" fill="#14263e"/>
+  <path d="M0 606 1200 438v362H0Z" fill="#253b59"/>
+  <g fill="none" stroke="#b7c3ca" stroke-width="2">
+    <path d="M114 642 484 590 1080 666M174 706 610 646 1020 714"/>
+    <path d="M156 104v522M1038 120v520" stroke-dasharray="8 12"/>
+  </g>
+  <g stroke="#314c5f" stroke-width="3">
+    <path d="m222 204 498-92 296 74-494 104Z" fill="#080f1b"/>
+    <path d="m222 204 2 118 299 84-1-116Z" fill="#142f43"/>
+    <path d="m522 290 494-104-2 122-493 98Z" fill="#0b2234"/>
+    <path d="m174 352 502-82 300 88-498 98Z" fill="#b7d8ff"/>
+    <path d="m174 352 2 120 302 84-2-100Z" fill="#7798bd"/>
+    <path d="m478 456 498-98-2 116-498 82Z" fill="#f1f5ff"/>
+    <path d="m258 516 492-96 296 86-492 104Z" fill="#080f1b"/>
+    <path d="m258 516 2 102 296 92-2-100Z" fill="#142f43"/>
+    <path d="m554 610 492-104-2 102-492 102Z" fill="#0b2234"/>
+  </g>
+  <g fill="none" stroke="#70b6ff" stroke-width="5">
+    <path d="M270 270h134l52-26h122l54 22h144"/>
+    <path d="M254 416h166l48-24h112l58 24h140"/>
+    <path d="M312 568h118l44-22h114l50 22h104"/>
+  </g>
+  <g fill="#70b6ff">
+    <circle cx="404" cy="270" r="8"/><circle cx="632" cy="266" r="8"/><circle cx="420" cy="416" r="8"/><circle cx="638" cy="416" r="8"/><circle cx="430" cy="568" r="8"/><circle cx="638" cy="568" r="8"/>
+  </g>
+  <g fill="#b7d8ff"><path d="m302 227 116-22v5l-116 23Z"/><path d="m320 239 74-14v4l-74 14Z"/><path d="m294 378 124-20v5l-124 20Z"/><path d="m314 390 78-13v4l-78 13Z"/></g>
+</svg>

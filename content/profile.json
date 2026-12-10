@@ -1,0 +1,80 @@
+{
+  "template": false,
+  "name": "Alessandro Ferrari",
+  "nickname": "Swr4ssy",
+  "role": "Game & Level Designer",
+  "intro": "Game and level designer with a diploma from AIV after three years of study. I design experiences, spaces and game mechanics, and I am currently learning C# videogame programming.",
+  "about": [
+    "I am a game and level designer with a diploma from AIV (Accademia Italiana Videogiochi) after three years of study.",
+    "On team projects I have worked on game and level design documentation, mechanics and obstacle design, scene lighting and environments, and team management.",
+    "I am currently learning C# videogame programming, so I can prototype my own ideas and work more closely with programmers."
+  ],
+  "skills": [
+    "Game design",
+    "Level design",
+    "Documentation (GDD / LDD)",
+    "Lighting & environments",
+    "Team management",
+    "Unity",
+    "Unreal Engine",
+    "C# (learning)"
+  ],
+  "highlights": [
+    {
+      "value": "3",
+      "label": "years of study at AIV"
+    },
+    {
+      "value": "3",
+      "label": "games released on itch.io"
+    },
+    {
+      "value": "7",
+      "label": "game-jam days for Xenolith"
+    }
+  ],
+  "disciplines": [
+    {
+      "title": "Game design",
+      "body": "Designing and documenting mechanics, power-ups, obstacles and gameplay loops."
+    },
+    {
+      "title": "Level design",
+      "body": "Shaping spaces and the player’s path, from paper map to finished scene."
+    },
+    {
+      "title": "Lighting & environments",
+      "body": "Lighting and set dressing that build atmosphere and guide the eye."
+    },
+    {
+      "title": "Team & documentation",
+      "body": "Coordinating the group and writing clear design docs that keep everyone aligned."
+    }
+  ],
+  "education": [
+    {
+      "title": "Game Design diploma",
+      "place": "AIV — Accademia Italiana Videogiochi",
+      "detail": "Three-year programme with released team projects."
+    },
+    {
+      "title": "C# videogame programming",
+      "place": "Ongoing",
+      "detail": "Self-directed study to prototype mechanics and systems."
+    }
+  ],
+  "links": [
+    {
+      "label": "alessandro.ferrari.gdu@gmail.com",
+      "url": "mailto:alessandro.ferrari.gdu@gmail.com"
+    },
+    {
+      "label": "+39 328 679 6227",
+      "url": "tel:+393286796227"
+    },
+    {
+      "label": "itch.io / swr4ssy",
+      "url": "https://swr4ssy.itch.io"
+    }
+  ]
+}

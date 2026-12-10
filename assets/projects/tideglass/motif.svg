@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Tideglass — tidal compass</title>
+  <desc>A quiet marine emblem formed by concentric tidal ellipses, a precise compass cross, and a warm directional bearing.</desc>
+  <rect width="1200" height="800" fill="#080f1b"/>
+  <ellipse cx="600" cy="400" rx="438" ry="266" fill="none" stroke="#123b6a" stroke-width="54"/>
+  <ellipse cx="600" cy="400" rx="378" ry="224" fill="none" stroke="#f1f5ff" stroke-opacity=".2" stroke-width="2"/>
+  <ellipse cx="600" cy="400" rx="314" ry="181" fill="none" stroke="#f1f5ff" stroke-opacity=".32" stroke-width="2"/>
+  <ellipse cx="600" cy="400" rx="248" ry="139" fill="none" stroke="#70b6ff" stroke-opacity=".78" stroke-width="3"/>
+  <ellipse cx="600" cy="400" rx="174" ry="96" fill="none" stroke="#f1f5ff" stroke-opacity=".54" stroke-width="2"/>
+  <ellipse cx="600" cy="400" rx="96" ry="53" fill="#123b6a" fill-opacity=".65" stroke="#f1f5ff" stroke-opacity=".72" stroke-width="2"/>
+  <line x1="600" y1="104" x2="600" y2="696" stroke="#f1f5ff" stroke-opacity=".65" stroke-width="2"/>
+  <line x1="124" y1="400" x2="1076" y2="400" stroke="#f1f5ff" stroke-opacity=".65" stroke-width="2"/>
+  <line x1="600" y1="142" x2="600" y2="270" stroke="#70b6ff" stroke-width="6" stroke-linecap="round"/>
+  <line x1="600" y1="530" x2="600" y2="658" stroke="#f1f5ff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+  <line x1="168" y1="400" x2="296" y2="400" stroke="#f1f5ff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+  <line x1="904" y1="400" x2="1032" y2="400" stroke="#f1f5ff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="600,244 616,386 600,372 584,386" fill="#70b6ff"/>
+  <circle cx="600" cy="400" r="12" fill="#f1f5ff"/><circle cx="600" cy="400" r="4" fill="#080f1b"/>
+  <circle cx="600" cy="134" r="5" fill="#f1f5ff"/><circle cx="600" cy="666" r="5" fill="#f1f5ff"/>
+</svg>

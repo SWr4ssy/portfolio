@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Tideglass — the shifting coast</title>
+  <desc>Layered marine cartography with three islands, fine coastal contours, and two contrasting routes crossing a deep tidal channel.</desc>
+  <rect width="1200" height="800" fill="#080f1b"/>
+  <path d="M0 0h448l-31 84 36 59-55 69 37 60-68 48 19 61-54 64 27 74-52 56 17 75-74 70H0z" fill="#123b6a"/>
+  <path d="M1200 0H780l35 72-31 60 55 65-28 68 48 54-20 67 64 54-28 73 51 58-16 77 71 72h219z" fill="#123b6a"/>
+  <path d="M448 0 417 84l36 59-55 69 37 60-68 48 19 61-54 64 27 74-52 56 17 75-74 70" fill="none" stroke="#f1f5ff" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M780 0l35 72-31 60 55 65-28 68 48 54-20 67 64 54-28 73 51 58-16 77 71 72" fill="none" stroke="#f1f5ff" stroke-opacity=".24" stroke-width="2"/>
+  <path d="M0 208c138-28 252 27 407 2M0 227c133-26 259 30 393 5M0 519c106-32 222 30 329-9M0 541c111-30 210 27 318-8M878 194c104 27 196-9 322 28M868 215c112 28 207-4 332 29M884 535c98-22 209 20 316-5M890 556c94-20 208 18 310-3" fill="none" stroke="#f1f5ff" stroke-opacity=".15" stroke-width="2"/>
+  <path d="M536 187c21-29 79-37 106-14 20 17 16 50-5 66-26 20-82 12-102-9-11-12-10-29 1-43z" fill="#123b6a" stroke="#f1f5ff" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M548 191c16-19 55-23 73-10 13 10 10 28-4 37-18 12-53 8-68-4-8-6-8-16-1-23z" fill="none" stroke="#f1f5ff" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M685 488c18-26 68-34 92-14 18 14 15 44-4 59-23 18-72 12-90-7-10-11-9-26 2-38z" fill="#123b6a" stroke="#f1f5ff" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M696 492c13-16 47-21 63-9 12 9 10 24-3 33-15 11-46 8-59-3-7-6-7-14-1-21z" fill="none" stroke="#f1f5ff" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M460 643c15-22 57-28 77-12 15 12 12 37-4 49-19 15-60 10-75-6-8-9-7-22 2-31z" fill="#123b6a" stroke="#f1f5ff" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M471 646c11-13 39-17 52-7 10 7 8 20-2 27-13 9-38 7-49-3-6-5-6-12-1-17z" fill="none" stroke="#f1f5ff" stroke-opacity=".3" stroke-width="2"/>
+  <polyline points="92,665 206,608 320,621 429,542 527,557 614,451 735,416 844,333 961,347 1100,257" fill="none" stroke="#70b6ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="67,126 194,178 302,166 401,252 496,280 575,357 690,379 777,461 887,480 1009,566 1134,591" fill="none" stroke="#f1f5ff" stroke-opacity=".9" stroke-width="3" stroke-dasharray="10 11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="665" r="7" fill="#70b6ff"/><circle cx="1100" cy="257" r="7" fill="#70b6ff"/>
+</svg>

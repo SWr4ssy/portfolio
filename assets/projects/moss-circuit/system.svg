@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Moss Circuit — habitat system</title>
+  <desc id="desc">Three distinct habitat modules exchange branching flows through a connected ecological system.</desc>
+  <rect width="1200" height="800" fill="#b7d8ff"/>
+  <rect x="76" y="84" width="1048" height="632" rx="38" fill="#253b59"/>
+  <g fill="#123b6a">
+    <rect x="126" y="198" width="274" height="382" rx="30"/><rect x="463" y="198" width="274" height="382" rx="30"/><rect x="800" y="198" width="274" height="382" rx="30"/>
+    <circle cx="263" cy="260" r="38" fill="#4da6ff"/><circle cx="600" cy="260" r="38" fill="#b7d8ff"/><circle cx="937" cy="260" r="38" fill="#4da6ff"/>
+  </g>
+  <g fill="none" stroke="#b7d8ff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M263 298v107m0 0-63 70m63-70 68 70m-68-70v125"/><path d="M600 298v94m0 0-73 61m73-61 71 61m-71-61v117"/><path d="M937 298v101m0 0-69 69m69-69 65 69m-65-69v121"/>
+    <path d="M200 475l26-6m-26 6 6-26m125 26-7-26m7 26 25-7 M527 453l26-6m-26 6 7-25m117 25-7-26m7 26 26-6 M868 468l26-6m-26 6 6-26m123 26-7-26m7 26 26-6"/>
+  </g>
+  <g fill="none" stroke="#4da6ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M400 388h46l17-18m-17 18 17 18 M737 388h46l17-18m-17 18 17 18"/>
+    <path d="M430 388h20m337 0h20"/>
+  </g>
+  <g fill="#4da6ff"><circle cx="443" cy="388" r="8"/><circle cx="780" cy="388" r="8"/></g>
+  <g fill="#b7d8ff">
+    <ellipse cx="196" cy="525" rx="35" ry="15" transform="rotate(-30 196 525)"/><ellipse cx="331" cy="525" rx="35" ry="15" transform="rotate(30 331 525)"/>
+    <ellipse cx="531" cy="526" rx="35" ry="15" transform="rotate(-30 531 526)"/><ellipse cx="668" cy="526" rx="35" ry="15" transform="rotate(30 668 526)"/>
+    <ellipse cx="868" cy="526" rx="35" ry="15" transform="rotate(-30 868 526)"/><ellipse cx="1005" cy="526" rx="35" ry="15" transform="rotate(30 1005 526)"/>
+  </g>
+</svg>

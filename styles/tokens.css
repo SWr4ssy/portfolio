@@ -1,0 +1,34 @@
+/* Palette "Notte profonda" — cambia questi valori per aggiornare i colori di tutto il sito. */
+:root {
+  --color-canvas: #070b14;      /* sfondo */
+  --color-surface: #0e1626;     /* card e pannelli */
+  --color-surface-2: #131e33;   /* superfici in rilievo / hover */
+  --color-navy: #0a1120;
+  --color-dark: #0b1424;        /* fasce scure */
+  --color-art-surface: #0e1626;
+  --color-rule: #1e2c44;        /* bordi e divisori */
+  --color-ink: #e6eefa;         /* testo principale */
+  --color-muted: #8a9bb8;       /* testo secondario */
+  --color-on-dark: #e6eefa;
+  --color-accent: #5ab0ff;      /* bottoni, link, dettagli */
+  --color-accent-2: #9fd3ff;    /* hover */
+  --color-on-accent: #04101f;   /* testo sopra l'accento */
+  --color-accent-soft: rgb(90 176 255 / 12%);
+  --color-link: #8cc8ff;
+  --color-focus: #9fd3ff;
+  --color-error: #ff8c99;
+  --font-body: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", ui-monospace, Consolas, monospace;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-section: clamp(3.5rem, 8vw, 7rem);
+  --radius-media: 1.25rem;
+  --radius-small: 0.75rem;
+  --content-max: 76rem;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --text-max: 65ch;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Signal Archive — deduction system</title>
+  <desc>Three distinct evidence clusters feed a central deduction node, which resolves into a quiet signal.</desc>
+  <rect width="1200" height="800" fill="#14263e"/>
+  <path d="M0 0h1200v145H0z" fill="#f1f5ff"/>
+  <g fill="none" stroke="#8295a1" stroke-width="3">
+    <path d="M308 220 512 362M308 400h204M308 580 512 438M892 220 688 362M892 400H688M892 580 688 438"/>
+    <path d="M600 400h244" stroke="#70b6ff" stroke-width="4"/>
+  </g>
+  <g stroke="#486171" stroke-width="2">
+    <rect x="104" y="158" width="204" height="124" rx="3" fill="#080f1b"/>
+    <path d="M130 190h146M130 212h92M130 244h116" fill="none" stroke="#9cb0bc"/>
+    <rect x="104" y="338" width="204" height="124" rx="3" fill="#f1f5ff"/>
+    <path d="M130 370h146M130 392h92M130 424h116" fill="none"/>
+    <rect x="104" y="518" width="204" height="124" rx="3" fill="#080f1b"/>
+    <path d="M130 550h146M130 572h92M130 604h116" fill="none" stroke="#9cb0bc"/>
+    <rect x="892" y="158" width="204" height="124" rx="3" fill="#f1f5ff"/>
+    <path d="M918 190h146M918 212h92M918 244h116" fill="none"/>
+    <rect x="892" y="338" width="204" height="124" rx="3" fill="#080f1b"/>
+    <path d="M918 370h146M918 392h92M918 424h116" fill="none" stroke="#9cb0bc"/>
+    <rect x="892" y="518" width="204" height="124" rx="3" fill="#f1f5ff"/>
+    <path d="M918 550h146M918 572h92M918 604h116" fill="none"/>
+  </g>
+  <circle cx="600" cy="400" r="88" fill="#080f1b"/>
+  <circle cx="600" cy="400" r="61" fill="#f1f5ff" stroke="#70b6ff" stroke-width="5"/>
+  <path d="M570 400h60M600 370v60M582 382l36 36M618 382l-36 36" fill="none" stroke="#080f1b" stroke-width="4"/>
+  <circle cx="844" cy="400" r="9" fill="#70b6ff"/>
+  <g fill="#70b6ff"><circle cx="308" cy="220" r="7"/><circle cx="308" cy="400" r="7"/><circle cx="308" cy="580" r="7"/></g>
+  <g fill="#080f1b"><circle cx="892" cy="220" r="7"/><circle cx="892" cy="400" r="7"/><circle cx="892" cy="580" r="7"/></g>
+  <path d="M88 700h1024" stroke="#c4c9c8" stroke-width="2"/>
+  <path d="M88 700h266" stroke="#70b6ff" stroke-width="5"/>
+</svg>

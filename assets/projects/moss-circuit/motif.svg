@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Moss Circuit — branching motif</title>
+  <desc id="desc">A clustered mosaic of rounded habitat tiles threaded by branching pathways and leaf-shaped forms.</desc>
+  <rect width="1200" height="800" fill="#123b6a"/>
+  <rect x="82" y="74" width="1036" height="652" rx="42" fill="#b7d8ff"/>
+  <g fill="#253b59">
+    <rect x="166" y="142" width="282" height="184" rx="28"/><rect x="470" y="142" width="188" height="184" rx="28" fill="#4da6ff"/><rect x="680" y="142" width="354" height="184" rx="28"/>
+    <rect x="166" y="344" width="188" height="184" rx="28" fill="#4da6ff"/><rect x="366" y="344" width="292" height="184" rx="28" fill="#123b6a"/><rect x="670" y="344" width="364" height="184" rx="28"/>
+    <rect x="166" y="546" width="282" height="110" rx="28"/><rect x="460" y="546" width="198" height="110" rx="28"/><rect x="670" y="546" width="364" height="110" rx="28" fill="#4da6ff"/>
+  </g>
+  <g fill="#123b6a">
+    <ellipse cx="254" cy="222" rx="57" ry="24" transform="rotate(-35 254 222)"/><ellipse cx="365" cy="244" rx="48" ry="21" transform="rotate(34 365 244)"/>
+    <ellipse cx="518" cy="218" rx="42" ry="19" transform="rotate(-34 518 218)"/><ellipse cx="610" cy="246" rx="43" ry="19" transform="rotate(34 610 246)"/>
+    <ellipse cx="769" cy="223" rx="56" ry="23" transform="rotate(-36 769 223)"/><ellipse cx="904" cy="241" rx="57" ry="24" transform="rotate(35 904 241)"/>
+    <ellipse cx="221" cy="425" rx="42" ry="18" transform="rotate(-35 221 425)"/><ellipse cx="305" cy="457" rx="43" ry="19" transform="rotate(34 305 457)"/>
+    <ellipse cx="445" cy="407" rx="52" ry="22" transform="rotate(-36 445 407)"/><ellipse cx="576" cy="464" rx="52" ry="22" transform="rotate(36 576 464)"/>
+    <ellipse cx="751" cy="420" rx="57" ry="24" transform="rotate(-34 751 420)"/><ellipse cx="928" cy="451" rx="62" ry="25" transform="rotate(35 928 451)"/>
+    <ellipse cx="246" cy="597" rx="52" ry="20" transform="rotate(-32 246 597)"/><ellipse cx="367" cy="606" rx="47" ry="19" transform="rotate(32 367 606)"/>
+    <ellipse cx="508" cy="600" rx="44" ry="18" transform="rotate(-34 508 600)"/><ellipse cx="611" cy="603" rx="44" ry="18" transform="rotate(34 611 603)"/>
+    <ellipse cx="756" cy="598" rx="59" ry="22" transform="rotate(-32 756 598)"/><ellipse cx="926" cy="601" rx="59" ry="22" transform="rotate(32 926 601)"/>
+  </g>
+  <g fill="none" stroke="#4da6ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M254 222q56 58 111 22m153-26q47 60 92 28m159-23q76 56 135 18 M221 425q40 57 84 32m140-50q63 77 131 57m175-44q87 87 177 31 M246 597q60-48 121 9m141-6q48-43 103 3m145-5q78-45 170 3"/>
+  </g>
+</svg>

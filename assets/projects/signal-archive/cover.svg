@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>Signal Archive — evidence field</title>
+  <desc>Six abstract evidence panels connected by fine routes, with three blue clue markers across a layered navy archive field.</desc>
+  <rect width="1200" height="800" fill="#080f1b"/>
+  <path d="M0 604 320 474 596 584 930 420 1200 510v290H0Z" fill="#0b2234"/>
+  <path d="M0 650 350 520 640 638 950 484 1200 568" fill="none" stroke="#315064" stroke-width="2"/>
+  <g fill="none" stroke="#7890a0" stroke-width="2">
+    <path d="M224 208 432 300 616 174 810 312 1000 210"/>
+    <path d="M224 208 272 508 432 300 526 530 616 174 712 520 810 312 928 526 1000 210"/>
+  </g>
+  <g stroke="#a7bac3" stroke-width="2">
+    <rect x="132" y="134" width="184" height="148" rx="3" fill="#b7d8ff"/>
+    <path d="M156 168h136M156 190h92M156 222h112" fill="none"/>
+    <rect x="350" y="252" width="164" height="158" rx="3" fill="#f1f5ff"/>
+    <path d="M374 286h116M374 310h74M374 350h116M374 374h84" fill="none"/>
+    <rect x="544" y="112" width="146" height="126" rx="3" fill="#b7d8ff"/>
+    <path d="M568 144h98M568 168h72M568 196h98" fill="none"/>
+    <rect x="732" y="258" width="164" height="148" rx="3" fill="#f1f5ff"/>
+    <path d="M756 292h112M756 318h78M756 352h112M756 376h60" fill="none"/>
+    <rect x="920" y="136" width="150" height="146" rx="3" fill="#b7d8ff"/>
+    <path d="M944 170h102M944 194h70M944 226h102" fill="none"/>
+    <rect x="564" y="472" width="178" height="132" rx="3" fill="#f1f5ff"/>
+    <path d="M588 506h130M588 530h86M588 560h130" fill="none"/>
+  </g>
+  <g fill="#70b6ff" stroke="#080f1b" stroke-width="7">
+    <circle cx="432" cy="300" r="13"/><circle cx="616" cy="174" r="13"/><circle cx="810" cy="312" r="13"/>
+  </g>
+  <g fill="#b7d8ff"><circle cx="224" cy="208" r="5"/><circle cx="1000" cy="210" r="5"/><circle cx="526" cy="530" r="5"/><circle cx="712" cy="520" r="5"/><circle cx="928" cy="526" r="5"/></g>
+</svg>

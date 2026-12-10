@@ -1,0 +1,80 @@
+{
+  "template": false,
+  "name": "Alessandro Ferrari",
+  "nickname": "Swr4ssy",
+  "role": "Game & Level Designer",
+  "intro": "Game e level designer diplomato all’AIV dopo tre anni di studio. Progetto esperienze, spazi e meccaniche di gioco, e sto imparando la programmazione di videogiochi in C#.",
+  "about": [
+    "Sono un game e level designer diplomato all’AIV (Accademia Italiana Videogiochi) dopo tre anni di studio.",
+    "Nei progetti di gruppo mi sono occupato di documentazione di game e level design, progettazione di meccaniche e ostacoli, illuminazione e ambientazione delle scene, fino alla gestione del team.",
+    "Attualmente sto imparando la programmazione di videogiochi in C#, per poter prototipare da solo le mie idee e collaborare meglio con i programmatori."
+  ],
+  "skills": [
+    "Game design",
+    "Level design",
+    "Documentazione (GDD / LDD)",
+    "Illuminazione e ambienti",
+    "Gestione del team",
+    "Unity",
+    "Unreal Engine",
+    "C# (in apprendimento)"
+  ],
+  "highlights": [
+    {
+      "value": "3",
+      "label": "anni di studio all’AIV"
+    },
+    {
+      "value": "3",
+      "label": "giochi pubblicati su itch.io"
+    },
+    {
+      "value": "7",
+      "label": "giorni di game jam per Xenolith"
+    }
+  ],
+  "disciplines": [
+    {
+      "title": "Game design",
+      "body": "Ideazione e documentazione di meccaniche, power-up, ostacoli e loop di gioco."
+    },
+    {
+      "title": "Level design",
+      "body": "Progettazione degli spazi e del percorso del giocatore, dalla mappa su carta alla scena."
+    },
+    {
+      "title": "Luci & ambienti",
+      "body": "Illuminazione e set dressing per costruire atmosfera e guidare lo sguardo."
+    },
+    {
+      "title": "Team & documentazione",
+      "body": "Coordinamento del gruppo e documenti di design chiari che tengono tutti allineati."
+    }
+  ],
+  "education": [
+    {
+      "title": "Diploma in Game Design",
+      "place": "AIV — Accademia Italiana Videogiochi",
+      "detail": "Percorso di tre anni con progetti di gruppo pubblicati."
+    },
+    {
+      "title": "Programmazione di videogiochi in C#",
+      "place": "In corso",
+      "detail": "Studio autonomo per prototipare meccaniche e sistemi."
+    }
+  ],
+  "links": [
+    {
+      "label": "alessandro.ferrari.gdu@gmail.com",
+      "url": "mailto:alessandro.ferrari.gdu@gmail.com"
+    },
+    {
+      "label": "+39 328 679 6227",
+      "url": "tel:+393286796227"
+    },
+    {
+      "label": "itch.io / swr4ssy",
+      "url": "https://swr4ssy.itch.io"
+    }
+  ]
+}

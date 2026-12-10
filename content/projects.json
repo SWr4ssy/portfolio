@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "how-it-ends",
+    "template": false,
+    "title": "How it Ends",
+    "classification": "released-game",
+    "summary": "A first-person psychological horror game set in a house facing a natural disaster, built around a ten-minute premise.",
+    "overview": [
+      "A first-person psychological horror game set in a house as a natural disaster approaches.",
+      "Its premise centers on a ten-minute experience."
+    ],
+    "contributions": [
+      "Team management and coordination.",
+      "All game design and level design documentation.",
+      "All lighting and environment work for the scene.",
+      "A small C# code contribution."
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/how-it-ends/cover.png",
+        "alt": "A dark first-person view of a teddy bear in a room, with an on-screen “F - Read” prompt.",
+        "width": 1919,
+        "height": 1079,
+        "caption": "A screenshot from How it Ends showing a teddy bear and an interaction prompt."
+      },
+      {
+        "kind": "video",
+        "src": "assets/projects/how-it-ends/gameplay-full.mp4",
+        "title": "How it Ends — full gameplay (audio temporarily omitted)",
+        "width": 640,
+        "height": 360,
+        "audio": "none"
+      }
+    ],
+    "gameUrl": "https://swr4ssy.itch.io/how-it-hends",
+    "role": "Team lead · Game & Level Designer · Lighting & environment",
+    "tags": [
+      "Psychological horror",
+      "First person",
+      "Download"
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "First-person psychological horror"
+      },
+      {
+        "label": "Length",
+        "value": "About a 10-minute experience"
+      },
+      {
+        "label": "Role",
+        "value": "Team lead, game & level designer"
+      },
+      {
+        "label": "Availability",
+        "value": "Download on itch.io"
+      }
+    ]
+  },
+  {
+    "slug": "star-race",
+    "template": false,
+    "title": "Star Race",
+    "classification": "released-game",
+    "summary": "A Unity HTML5 racing game with timed laps and increasingly difficult obstacles.",
+    "overview": [
+      "A racing game built with Unity and playable in HTML5.",
+      "Players use WASD controls to complete timed laps while facing increasingly difficult obstacles."
+    ],
+    "contributions": [
+      "Documentation and design of the power-up mechanics.",
+      "Design of the track obstacles and their rising difficulty.",
+      "Visual development of the menu and game scene."
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/star-race/cover.png",
+        "alt": "A pixel-art spaceship races between planets and obstacles; a timer and speed display are visible.",
+        "width": 2550,
+        "height": 1412,
+        "caption": "A Star Race gameplay screenshot showing a spaceship between planets and obstacles."
+      }
+    ],
+    "gameUrl": "https://luca-oropallo.itch.io/star-race",
+    "role": "Game Designer · Menu & scene visuals",
+    "tags": [
+      "Racing",
+      "Unity",
+      "Browser (HTML5)"
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Timed racing"
+      },
+      {
+        "label": "Engine",
+        "value": "Unity"
+      },
+      {
+        "label": "Platform",
+        "value": "Browser (HTML5)"
+      },
+      {
+        "label": "Controls",
+        "value": "WASD"
+      },
+      {
+        "label": "Availability",
+        "value": "Playable on itch.io"
+      }
+    ]
+  },
+  {
+    "slug": "xenolith",
+    "template": false,
+    "title": "Xenolith",
+    "classification": "released-game",
+    "summary": "A Windows underwater horror exploration and photography game made for a seven-day game jam.",
+    "overview": [
+      "An underwater horror game for Windows focused on exploration and photography.",
+      "Created for a seven-day game jam."
+    ],
+    "contributions": [
+      "Game design documentation.",
+      "Level design for the opening section of the map."
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/cover.png",
+        "alt": "A dim underwater scene faces a lit triangular doorway across a tiled floor.",
+        "width": 1120,
+        "height": 630,
+        "caption": "A Xenolith screenshot showing an illuminated doorway in a dark underwater setting."
+      }
+    ],
+    "gameUrl": "https://lucabrunetti.itch.io/xenolith",
+    "role": "Game & Level Designer",
+    "tags": [
+      "Underwater horror",
+      "Game jam",
+      "Windows"
+    ],
+    "facts": [
+      {
+        "label": "Genre",
+        "value": "Underwater exploration & photography horror"
+      },
+      {
+        "label": "Platform",
+        "value": "Windows"
+      },
+      {
+        "label": "Context",
+        "value": "Seven-day game jam"
+      },
+      {
+        "label": "Role",
+        "value": "Game & level designer"
+      },
+      {
+        "label": "Availability",
+        "value": "Download on itch.io"
+      }
+    ]
+  },
+  {
+    "slug": "casa-unreal",
+    "template": false,
+    "title": "Liminal Room",
+    "classification": "level-design",
+    "summary": "An AIV level in Unreal Engine: a deliberately empty liminal space, made at a classmate’s request from her level design document, where light and dust tell the story of the place.",
+    "overview": [
+      "A level built in Unreal Engine during my studies at AIV, at the request of a classmate who asked me to create a liminal room from her level design document.",
+      "A liminal space is a place of transition, suspended and uninhabited: that is why the house is deliberately empty and low on detail, with only wooden beams, wallpaper, a few boxes and a kitchen.",
+      "With no props filling the scene, the lighting does the work: warm shafts through the curtains, volumetric fog and floating dust create an unsettling mood and guide the player’s eye."
+    ],
+    "contributions": [
+      "Interpreting the request and the level design document.",
+      "Building the level in Unreal Engine, keeping the space deliberately empty and free of unnecessary detail.",
+      "All scene lighting: volumetric light, fog and particles."
+    ],
+    "role": "Level Designer · Lighting — solo work",
+    "tags": [
+      "Unreal Engine",
+      "AIV",
+      "Liminal space"
+    ],
+    "facts": [
+      {
+        "label": "Engine",
+        "value": "Unreal Engine"
+      },
+      {
+        "label": "Context",
+        "value": "AIV project"
+      },
+      {
+        "label": "Role",
+        "value": "The whole level and lighting, solo"
+      },
+      {
+        "label": "Brief",
+        "value": "Liminal room requested by a classmate, from a level design document"
+      },
+      {
+        "label": "Focus",
+        "value": "Lighting and atmosphere"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/casa-unreal/cover.webp",
+        "alt": "An empty liminal room with wooden beams, a table with boxes and a kitchen; warm light enters through the windows.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "The kitchen, lit only by the light coming through the windows."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/casa-unreal/stanza.webp",
+        "alt": "A bedroom with damask wallpaper, a desk, empty shelves and a shaft of light on the floor.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "An empty room with a shaft of light on the floor."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/casa-unreal/finestre.webp",
+        "alt": "Curtained windows letting in warm light, with dust particles floating in the air.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "Volumetric light and dust in front of the windows."
+      }
+    ]
+  },
+  {
+    "slug": "rovine-deserto",
+    "template": false,
+    "title": "Desert Ruins",
+    "classification": "level-design",
+    "summary": "A free-theme AIV level in Unreal Engine, inspired by reference images: from a cave full of plants, the view opens onto ruins and a lone tower among the dunes.",
+    "overview": [
+      "A level built in Unreal Engine during my studies at AIV, with a free theme.",
+      "I took inspiration from a few reference images and designed and built the environment from there: overgrown stone ruins among sand dunes.",
+      "Framing the shot from the cave draws attention to the tower at the centre — the landmark the player is guided towards."
+    ],
+    "contributions": [
+      "Gathering reference images for inspiration.",
+      "Concept and level design of the environment, on a free theme.",
+      "Building the scene in Unreal Engine, using natural framing and landmarks to guide the player.",
+      "All scene lighting."
+    ],
+    "role": "Level Designer · Lighting — solo work",
+    "tags": [
+      "Unreal Engine",
+      "AIV",
+      "Free theme"
+    ],
+    "facts": [
+      {
+        "label": "Engine",
+        "value": "Unreal Engine"
+      },
+      {
+        "label": "Context",
+        "value": "AIV project"
+      },
+      {
+        "label": "Role",
+        "value": "The whole level and lighting, solo"
+      },
+      {
+        "label": "Brief",
+        "value": "Free theme, inspired by reference images"
+      },
+      {
+        "label": "Setting",
+        "value": "Ruins in the desert"
+      },
+      {
+        "label": "Focus",
+        "value": "Composition and landmarks"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/rovine-deserto/cover.webp",
+        "alt": "From inside a cave with plants and roots, stone ruins and a tall tower are visible among sand dunes.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "The tower among the dunes, seen from the cave."
+      }
+    ]
+  }
+]

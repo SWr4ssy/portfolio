@@ -1,0 +1,302 @@
+[
+  {
+    "slug": "how-it-ends",
+    "template": false,
+    "title": "How it Ends",
+    "classification": "released-game",
+    "summary": "Gioco horror psicologico in prima persona ambientato in una casa minacciata da un disastro naturale, basato su una premessa di dieci minuti.",
+    "overview": [
+      "Gioco horror psicologico in prima persona ambientato in una casa mentre si avvicina un disastro naturale.",
+      "La premessa ruota attorno a un’esperienza di dieci minuti."
+    ],
+    "contributions": [
+      "Gestione del team e coordinamento del lavoro.",
+      "Tutta la documentazione di game design e level design.",
+      "Tutto il lavoro di illuminazione e ambientazione della scena.",
+      "Un piccolo contributo al codice in C#."
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/how-it-ends/cover.png",
+        "alt": "Una visuale in prima persona buia mostra un orsacchiotto in una stanza e il comando “F - Read”.",
+        "width": 1919,
+        "height": 1079,
+        "caption": "Schermata di How it Ends con un orsacchiotto e un comando di interazione."
+      },
+      {
+        "kind": "video",
+        "src": "assets/projects/how-it-ends/gameplay-full.mp4",
+        "title": "How it Ends — gameplay completo (audio temporaneamente omesso)",
+        "width": 640,
+        "height": 360,
+        "audio": "none"
+      }
+    ],
+    "gameUrl": "https://swr4ssy.itch.io/how-it-hends",
+    "role": "Team lead · Game & Level Designer · Luci e ambienti",
+    "tags": [
+      "Horror psicologico",
+      "Prima persona",
+      "Download"
+    ],
+    "facts": [
+      {
+        "label": "Genere",
+        "value": "Horror psicologico in prima persona"
+      },
+      {
+        "label": "Durata",
+        "value": "Esperienza di circa 10 minuti"
+      },
+      {
+        "label": "Ruolo",
+        "value": "Team lead, game & level designer"
+      },
+      {
+        "label": "Disponibilità",
+        "value": "Download su itch.io"
+      }
+    ]
+  },
+  {
+    "slug": "star-race",
+    "template": false,
+    "title": "Star Race",
+    "classification": "released-game",
+    "summary": "Gioco di corse HTML5 realizzato con Unity, con giri a tempo e ostacoli sempre più difficili.",
+    "overview": [
+      "Gioco di corse realizzato con Unity e disponibile in HTML5.",
+      "Si usano i comandi WASD per completare giri a tempo affrontando ostacoli sempre più difficili."
+    ],
+    "contributions": [
+      "Documentazione e progettazione delle meccaniche di power-up.",
+      "Progettazione degli ostacoli del tracciato e della loro difficoltà crescente.",
+      "Sviluppo visivo del menu e della scena di gioco."
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/star-race/cover.png",
+        "alt": "Un’astronave in pixel art corre tra pianeti e ostacoli; sono visibili un timer e la velocità.",
+        "width": 2550,
+        "height": 1412,
+        "caption": "Schermata di gioco di Star Race con un’astronave tra pianeti e ostacoli."
+      }
+    ],
+    "gameUrl": "https://luca-oropallo.itch.io/star-race",
+    "role": "Game Designer · Visual di menu e scena",
+    "tags": [
+      "Racing",
+      "Unity",
+      "Browser (HTML5)"
+    ],
+    "facts": [
+      {
+        "label": "Genere",
+        "value": "Corse a tempo"
+      },
+      {
+        "label": "Motore",
+        "value": "Unity"
+      },
+      {
+        "label": "Piattaforma",
+        "value": "Browser (HTML5)"
+      },
+      {
+        "label": "Comandi",
+        "value": "WASD"
+      },
+      {
+        "label": "Disponibilità",
+        "value": "Giocabile su itch.io"
+      }
+    ]
+  },
+  {
+    "slug": "xenolith",
+    "template": false,
+    "title": "Xenolith",
+    "classification": "released-game",
+    "summary": "Gioco horror di esplorazione e fotografia subacquea per Windows, realizzato durante una game jam di sette giorni.",
+    "overview": [
+      "Gioco horror subacqueo per Windows incentrato su esplorazione e fotografia.",
+      "Realizzato durante una game jam di sette giorni."
+    ],
+    "contributions": [
+      "Documentazione di game design.",
+      "Level design della porzione iniziale della mappa."
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/cover.png",
+        "alt": "Una scena subacquea buia mostra una porta triangolare illuminata oltre un pavimento piastrellato.",
+        "width": 1120,
+        "height": 630,
+        "caption": "Schermata di Xenolith con una porta illuminata in un ambiente subacqueo buio."
+      }
+    ],
+    "gameUrl": "https://lucabrunetti.itch.io/xenolith",
+    "role": "Game & Level Designer",
+    "tags": [
+      "Horror subacqueo",
+      "Game jam",
+      "Windows"
+    ],
+    "facts": [
+      {
+        "label": "Genere",
+        "value": "Horror di esplorazione e fotografia subacquea"
+      },
+      {
+        "label": "Piattaforma",
+        "value": "Windows"
+      },
+      {
+        "label": "Contesto",
+        "value": "Game jam di 7 giorni"
+      },
+      {
+        "label": "Ruolo",
+        "value": "Game & level designer"
+      },
+      {
+        "label": "Disponibilità",
+        "value": "Download su itch.io"
+      }
+    ]
+  },
+  {
+    "slug": "casa-unreal",
+    "template": false,
+    "title": "Stanza liminale",
+    "classification": "level-design",
+    "summary": "Livello AIV in Unreal Engine: uno spazio liminale volutamente vuoto, realizzato su richiesta di una compagna di corso partendo dalla sua documentazione di level design, dove sono la luce e la polvere a raccontare l’ambiente.",
+    "overview": [
+      "Livello realizzato in Unreal Engine durante il percorso all’AIV, su richiesta di una compagna di corso che mi ha chiesto di creare una stanza liminale partendo dalla sua documentazione di level design.",
+      "Uno spazio liminale è un luogo di passaggio, sospeso e disabitato: per questo la casa è volutamente vuota e povera di dettagli, con solo travi in legno, carta da parati, qualche scatolone e una cucina.",
+      "Senza oggetti a riempire la scena, è la luce a fare il lavoro: i raggi caldi che filtrano dalle tende, la nebbia volumetrica e la polvere sospesa creano un’atmosfera inquietante e guidano lo sguardo del giocatore."
+    ],
+    "contributions": [
+      "Interpretazione della richiesta e della documentazione di level design.",
+      "Costruzione del livello in Unreal Engine, mantenendo lo spazio volutamente vuoto e senza dettagli superflui.",
+      "Illuminazione completa della scena: luce volumetrica, nebbia e particelle."
+    ],
+    "role": "Level Designer · Luci — lavoro individuale",
+    "tags": [
+      "Unreal Engine",
+      "AIV",
+      "Spazio liminale"
+    ],
+    "facts": [
+      {
+        "label": "Motore",
+        "value": "Unreal Engine"
+      },
+      {
+        "label": "Contesto",
+        "value": "Progetto AIV"
+      },
+      {
+        "label": "Ruolo",
+        "value": "Tutto il livello e le luci, da solo"
+      },
+      {
+        "label": "Brief",
+        "value": "Stanza liminale richiesta da una compagna, da documentazione di level design"
+      },
+      {
+        "label": "Focus",
+        "value": "Illuminazione e atmosfera"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/casa-unreal/cover.webp",
+        "alt": "Stanza liminale vuota con travi in legno, un tavolo con scatoloni e una cucina; la luce calda entra dalle finestre.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "La cucina, illuminata solo dalla luce che filtra dalle finestre."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/casa-unreal/stanza.webp",
+        "alt": "Camera con carta da parati damascata, una scrivania, scaffali vuoti e un raggio di luce sul pavimento.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "Una camera vuota con un raggio di luce sul pavimento."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/casa-unreal/finestre.webp",
+        "alt": "Finestre con tende tirate da cui entra luce calda, con particelle di polvere sospese nell’aria.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "Luce volumetrica e polvere davanti alle finestre."
+      }
+    ]
+  },
+  {
+    "slug": "rovine-deserto",
+    "template": false,
+    "title": "Rovine nel deserto",
+    "classification": "level-design",
+    "summary": "Livello AIV a tema libero in Unreal Engine, ispirato a immagini di reference: da una grotta piena di vegetazione si apre la vista su rovine e una torre isolata tra le dune.",
+    "overview": [
+      "Livello realizzato in Unreal Engine durante il percorso all’AIV, con tema libero.",
+      "Ho preso spunto da alcune immagini di reference e da lì ho progettato e costruito l’ambiente: rovine di pietra ricoperte di vegetazione in mezzo alle dune di sabbia.",
+      "L’inquadratura dalla grotta fa da cornice naturale e porta l’attenzione sulla torre al centro, il punto di riferimento verso cui il giocatore viene guidato."
+    ],
+    "contributions": [
+      "Raccolta di immagini di reference da cui prendere spunto.",
+      "Ideazione e level design dell’ambiente, a tema libero.",
+      "Costruzione della scena in Unreal Engine, con cornici naturali e punti di riferimento per guidare il giocatore.",
+      "Illuminazione completa della scena."
+    ],
+    "role": "Level Designer · Luci — lavoro individuale",
+    "tags": [
+      "Unreal Engine",
+      "AIV",
+      "Tema libero"
+    ],
+    "facts": [
+      {
+        "label": "Motore",
+        "value": "Unreal Engine"
+      },
+      {
+        "label": "Contesto",
+        "value": "Progetto AIV"
+      },
+      {
+        "label": "Ruolo",
+        "value": "Tutto il livello e le luci, da solo"
+      },
+      {
+        "label": "Brief",
+        "value": "Tema libero, ispirato a immagini di reference"
+      },
+      {
+        "label": "Ambientazione",
+        "value": "Rovine nel deserto"
+      },
+      {
+        "label": "Focus",
+        "value": "Composizione e punti di riferimento"
+      }
+    ],
+    "media": [
+      {
+        "kind": "image",
+        "src": "assets/projects/rovine-deserto/cover.webp",
+        "alt": "Dall’interno di una grotta con piante e radici si vedono rovine di pietra e una torre alta tra le dune di sabbia.",
+        "width": 1835,
+        "height": 1032,
+        "caption": "La torre tra le dune, vista dalla grotta."
+      }
+    ]
+  }
+]
