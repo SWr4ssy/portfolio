@@ -112,7 +112,8 @@
         "title": "Texturing the house begins",
         "body": [
           "With the wall UVs ready, I started giving the house its look: the walls now have a worn patterned wallpaper over cracked plaster, and the skirting board has its own light material.",
-          "The floor, ceiling and windows are still placeholders: they are the next steps."
+          "Later in the day I extended the work to every wall of the room, so the wall material is consistent from any angle, and the window and door also got a first light material.",
+          "The floor and ceiling are still placeholders: they are the next steps."
         ],
         "media": [
           {
@@ -122,6 +123,14 @@
             "width": 1228,
             "height": 914,
             "caption": "The first wall materials: worn wallpaper and cracked plaster."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/texturing-muri.png",
+            "alt": "Top-down view of the room without a ceiling: every wall has the dark wallpaper, with the light-coloured window and door and the grey floor.",
+            "width": 918,
+            "height": 879,
+            "caption": "Every wall of the room with the new material, plus the window and door."
           }
         ]
       }

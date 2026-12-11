@@ -112,7 +112,8 @@
         "title": "Inizia il texturing della casa",
         "body": [
           "Con l’UV dei muri pronta ho cominciato a dare un aspetto alla casa: sulle pareti c’è una carta da parati a motivi, consumata e con l’intonaco crepato, e il battiscopa ha il suo materiale chiaro.",
-          "Pavimento, soffitto e finestre sono ancora provvisori: saranno i prossimi passi."
+          "Più avanti nella giornata ho esteso il lavoro a tutti i muri della stanza, così il materiale delle pareti è uniforme da ogni angolazione, e anche la finestra e la porta hanno un primo materiale chiaro.",
+          "Il pavimento e il soffitto sono ancora provvisori: saranno i prossimi passi."
         ],
         "media": [
           {
@@ -122,6 +123,14 @@
             "width": 1228,
             "height": 914,
             "caption": "I primi materiali sulle pareti: carta da parati consumata e intonaco crepato."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/texturing-muri.png",
+            "alt": "Vista dall’alto della stanza senza soffitto: tutte le pareti hanno la carta da parati scura, con la finestra e la porta dal materiale chiaro e il pavimento grigio.",
+            "width": 918,
+            "height": 879,
+            "caption": "Tutti i muri della stanza con il nuovo materiale, insieme a finestra e porta."
           }
         ]
       }
