@@ -10,14 +10,14 @@
   --color-ink: #e3e6eb;         /* testo principale */
   --color-muted: #8b919c;       /* testo secondario */
   --color-on-dark: #e3e6eb;
-  --color-accent: #5b86c9;      /* bottoni, link, dettagli */
-  --color-accent-2: #8fb0e0;    /* hover */
-  --color-button: #1d3a6b;     /* bottoni pieni: blu molto scuro */
-  --color-button-hover: #27497f;
+  --color-accent: #527ab8;      /* bottoni, link, dettagli */
+  --color-accent-2: #7d9dcf;    /* hover */
+  --color-button: #132a52;     /* bottoni pieni: blu molto scuro */
+  --color-button-hover: #1b3768;
   --color-on-accent: #f2f5fa;   /* testo sopra l'accento */
-  --color-accent-soft: rgb(91 134 201 / 12%);
-  --color-link: #8fb0e0;
-  --color-focus: #8fb0e0;
+  --color-accent-soft: rgb(82 122 184 / 12%);
+  --color-link: #7d9dcf;
+  --color-focus: #7d9dcf;
   --color-error: #ff8c99;
   --font-body: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
   --font-display: "Segoe UI Variable Display", "Segoe UI", Inter, system-ui, -apple-system, sans-serif;

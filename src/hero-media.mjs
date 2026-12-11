@@ -62,14 +62,43 @@ function mount(element) {
   video.addEventListener('error', onError);
   button.addEventListener('click', onClick);
   preference.addEventListener('change', onPreference);
+  const detachScroll = attachScrollEffect(element, preference);
   state.detach = () => {
     video.removeEventListener('playing', label); video.removeEventListener('pause', label);
     video.removeEventListener('error', onError); button.removeEventListener('click', onClick);
     preference.removeEventListener('change', onPreference);
+    detachScroll();
   };
   label();
   if (!state.reduced) attempt();
   return () => dispose(element);
+}
+
+// Effetto di scorrimento: il banner espone --hero-p (0 in cima, 1 quando è uscito dallo schermo).
+function attachScrollEffect(element, preference) {
+  const hero = element.closest('.home-hero');
+  const win = element.ownerDocument.defaultView;
+  if (!hero || !win) return () => {};
+  let frame = 0;
+  const update = () => {
+    frame = 0;
+    if (preference.matches) { hero.style.removeProperty('--hero-p'); return; }
+    const height = hero.offsetHeight || 1;
+    const progress = Math.min(1, Math.max(0, -hero.getBoundingClientRect().top / height));
+    hero.style.setProperty('--hero-p', progress.toFixed(4));
+  };
+  const onScroll = () => { if (!frame) frame = win.requestAnimationFrame(update); };
+  win.addEventListener('scroll', onScroll, { passive: true });
+  win.addEventListener('resize', onScroll);
+  preference.addEventListener('change', onScroll);
+  update();
+  return () => {
+    if (frame) win.cancelAnimationFrame(frame);
+    win.removeEventListener('scroll', onScroll);
+    win.removeEventListener('resize', onScroll);
+    preference.removeEventListener('change', onScroll);
+    hero.style.removeProperty('--hero-p');
+  };
 }
 
 function dispose(element) {
