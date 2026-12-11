@@ -106,6 +106,24 @@
             "caption": "L’UV dei muri scalata per una densità uniforme delle texture."
           }
         ]
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Inizia il texturing della casa",
+        "body": [
+          "Con l’UV dei muri pronta ho cominciato a dare un aspetto alla casa: sulle pareti c’è una carta da parati a motivi, consumata e con l’intonaco crepato, e il battiscopa ha il suo materiale chiaro.",
+          "Pavimento, soffitto e finestre sono ancora provvisori: saranno i prossimi passi."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/texturing-stanza.webp",
+            "alt": "Una stanza vuota con le pareti rivestite da carta da parati scura a motivi e intonaco crepato, battiscopa chiaro, pavimento grigio e soffitto marrone ancora senza texture.",
+            "width": 1228,
+            "height": 914,
+            "caption": "I primi materiali sulle pareti: carta da parati consumata e intonaco crepato."
+          }
+        ]
       }
     ]
   },

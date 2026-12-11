@@ -106,6 +106,24 @@
             "caption": "Wall UVs scaled for an even texture density."
           }
         ]
+      },
+      {
+        "date": "2026-12-11",
+        "title": "Texturing the house begins",
+        "body": [
+          "With the wall UVs ready, I started giving the house its look: the walls now have a worn patterned wallpaper over cracked plaster, and the skirting board has its own light material.",
+          "The floor, ceiling and windows are still placeholders: they are the next steps."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/texturing-stanza.webp",
+            "alt": "An empty room with walls covered in dark patterned wallpaper and cracked plaster, a light skirting board, a grey floor and a brown ceiling not yet textured.",
+            "width": 1228,
+            "height": 914,
+            "caption": "The first wall materials: worn wallpaper and cracked plaster."
+          }
+        ]
       }
     ]
   },
