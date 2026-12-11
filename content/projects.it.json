@@ -113,7 +113,8 @@
         "body": [
           "Con l’UV dei muri pronta ho cominciato a dare un aspetto alla casa: sulle pareti c’è una carta da parati a motivi, consumata e con l’intonaco crepato, e il battiscopa ha il suo materiale chiaro.",
           "Più avanti nella giornata ho esteso il lavoro a tutti i muri della stanza, così il materiale delle pareti è uniforme da ogni angolazione, e anche la finestra e la porta hanno un primo materiale chiaro.",
-          "Il pavimento e il soffitto sono ancora provvisori: saranno i prossimi passi."
+          "Poi ho aggiunto sulle pareti un effetto di graffi, per farle sembrare vissute e rovinate dal tempo.",
+          "Prossimi passi: piccole zone di muffa e polvere sui muri, poi il pavimento e il soffitto, che sono ancora provvisori."
         ],
         "media": [
           {
@@ -131,6 +132,14 @@
             "width": 918,
             "height": 879,
             "caption": "Tutti i muri della stanza con il nuovo materiale, insieme a finestra e porta."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/muri-graffi.png",
+            "alt": "Vista dall’alto della stanza senza soffitto: le pareti scure a motivi mostrano graffi e crepe, con porta e finestra chiare.",
+            "width": 921,
+            "height": 912,
+            "caption": "L’effetto dei graffi sulle pareti."
           }
         ]
       }
