@@ -1,6 +1,6 @@
 import { createMedia } from './media.mjs';
 import { pageUrl } from './urls.mjs';
-import { createHeroMedia } from './hero-media.mjs?v=restyle-12';
+import { createHeroMedia } from './hero-media.mjs?v=restyle-13';
 
 function el(doc, tag, text, className) {
   const node = doc.createElement(tag);

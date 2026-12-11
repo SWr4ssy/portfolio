@@ -1,7 +1,7 @@
-import { loadSite } from './load.mjs?v=restyle-12';
+import { loadSite } from './load.mjs?v=restyle-13';
 import { legacyRedirect, parseLocation } from './routes.mjs';
-import { createPage } from './pages.mjs?v=restyle-12';
-import { mountHeroMedia, suspendHeroMedia } from './hero-media.mjs?v=restyle-12';
+import { createPage } from './pages.mjs?v=restyle-13';
+import { mountHeroMedia, suspendHeroMedia } from './hero-media.mjs?v=restyle-13';
 
 const app = document.querySelector('#app');
 let disposeHeroMedia = () => {};

@@ -1,21 +1,23 @@
-/* Palette "Notte profonda" — cambia questi valori per aggiornare i colori di tutto il sito. */
+/* Palette "Nero e blu notte" — cambia questi valori per aggiornare i colori di tutto il sito. */
 :root {
-  --color-canvas: #070b14;      /* sfondo */
-  --color-surface: #0e1626;     /* card e pannelli */
-  --color-surface-2: #131e33;   /* superfici in rilievo / hover */
-  --color-navy: #0a1120;
-  --color-dark: #0b1424;        /* fasce scure */
-  --color-art-surface: #0e1626;
-  --color-rule: #1e2c44;        /* bordi e divisori */
-  --color-ink: #e6eefa;         /* testo principale */
-  --color-muted: #8a9bb8;       /* testo secondario */
-  --color-on-dark: #e6eefa;
-  --color-accent: #5ab0ff;      /* bottoni, link, dettagli */
-  --color-accent-2: #9fd3ff;    /* hover */
-  --color-on-accent: #04101f;   /* testo sopra l'accento */
-  --color-accent-soft: rgb(90 176 255 / 12%);
-  --color-link: #8cc8ff;
-  --color-focus: #9fd3ff;
+  --color-canvas: #050608;      /* sfondo */
+  --color-surface: #0b0d12;     /* card e pannelli */
+  --color-surface-2: #11151c;   /* superfici in rilievo / hover */
+  --color-navy: #080a10;
+  --color-dark: #07090d;        /* fasce scure */
+  --color-art-surface: #0b0d12;
+  --color-rule: #1a1f29;        /* bordi e divisori */
+  --color-ink: #e3e6eb;         /* testo principale */
+  --color-muted: #8b919c;       /* testo secondario */
+  --color-on-dark: #e3e6eb;
+  --color-accent: #5b86c9;      /* bottoni, link, dettagli */
+  --color-accent-2: #8fb0e0;    /* hover */
+  --color-button: #1d3a6b;     /* bottoni pieni: blu molto scuro */
+  --color-button-hover: #27497f;
+  --color-on-accent: #f2f5fa;   /* testo sopra l'accento */
+  --color-accent-soft: rgb(91 134 201 / 12%);
+  --color-link: #8fb0e0;
+  --color-focus: #8fb0e0;
   --color-error: #ff8c99;
   --font-body: "Segoe UI Variable Text", "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
   --font-display: "Segoe UI Variable Display", "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
