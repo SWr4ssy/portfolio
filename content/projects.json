@@ -148,7 +148,9 @@
         "title": "Walls finished",
         "body": [
           "Texturing the walls is complete: every wall in the room now has its worn surface, with cracks and signs of age.",
-          "The colours are not final yet: the palette may change after testing with Unity’s real lighting, since the in-game result can look very different from the preview."
+          "The colours are not final yet: the palette may change after testing with Unity’s real lighting, since the in-game result can look very different from the preview.",
+          "Later I ran a first test with the wooden ceiling and the skirting board.",
+          "The test helped me find some mistakes: a few UVs were not laid out straight, so the texture breaks, especially around the window. I will fix them before moving on."
         ],
         "media": [
           {
@@ -158,6 +160,14 @@
             "width": 1063,
             "height": 910,
             "caption": "The finished walls, waiting for the Unity lighting tests."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/test-soffitto.png",
+            "alt": "The room with the wooden plank ceiling, the dark skirting board, the patterned walls and the door; near the window the frame texture looks broken.",
+            "width": 1010,
+            "height": 910,
+            "caption": "First test with ceiling and skirting board: the texture near the window is broken by crooked UVs."
           }
         ]
       }
@@ -182,19 +192,19 @@
     "media": [
       {
         "kind": "image",
-        "src": "assets/projects/how-it-ends/cover.png",
-        "alt": "A dark first-person view of a teddy bear in a room, with an on-screen “F - Read” prompt.",
-        "width": 1919,
-        "height": 1079,
-        "caption": "A screenshot from How it Ends showing a teddy bear and an interaction prompt."
-      },
-      {
-        "kind": "image",
         "src": "assets/projects/how-it-ends/logo.png",
         "alt": "The How it Ends logo: a hand-drawn white symbol over a figure in red, on a dark blue background with indistinct shapes.",
         "width": 454,
         "height": 387,
         "caption": "The How it Ends logo."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/how-it-ends/cover.png",
+        "alt": "A dark first-person view of a teddy bear in a room, with an on-screen “F - Read” prompt.",
+        "width": 1919,
+        "height": 1079,
+        "caption": "A screenshot from How it Ends showing a teddy bear and an interaction prompt."
       },
       {
         "kind": "image",

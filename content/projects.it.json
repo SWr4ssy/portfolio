@@ -148,7 +148,9 @@
         "title": "Muri completati",
         "body": [
           "Il texturing dei muri è completo: tutte le pareti della stanza hanno la loro superficie consumata, con crepe e segni del tempo.",
-          "I colori non sono ancora definitivi: la palette potrebbe cambiare dopo i test con le luci vere di Unity, perché il risultato in gioco può essere molto diverso dall’anteprima."
+          "I colori non sono ancora definitivi: la palette potrebbe cambiare dopo i test con le luci vere di Unity, perché il risultato in gioco può essere molto diverso dall’anteprima.",
+          "Più tardi ho fatto un primo test con il soffitto in legno e il battiscopa.",
+          "Il test è servito a trovare degli errori: alcune UV non erano posizionate dritte e la texture si rompe, soprattutto vicino alla finestra. Le sistemerò prima di andare avanti."
         ],
         "media": [
           {
@@ -158,6 +160,14 @@
             "width": 1063,
             "height": 910,
             "caption": "I muri completati, in attesa dei test con le luci di Unity."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/test-soffitto.png",
+            "alt": "La stanza con il soffitto in assi di legno, il battiscopa scuro, le pareti a motivi e la porta; vicino alla finestra la texture della cornice appare rotta.",
+            "width": 1010,
+            "height": 910,
+            "caption": "Primo test con soffitto e battiscopa: vicino alla finestra si vede la texture rotta dalle UV storte."
           }
         ]
       }
@@ -182,19 +192,19 @@
     "media": [
       {
         "kind": "image",
-        "src": "assets/projects/how-it-ends/cover.png",
-        "alt": "Una visuale in prima persona buia mostra un orsacchiotto in una stanza e il comando “F - Read”.",
-        "width": 1919,
-        "height": 1079,
-        "caption": "Schermata di How it Ends con un orsacchiotto e un comando di interazione."
-      },
-      {
-        "kind": "image",
         "src": "assets/projects/how-it-ends/logo.png",
         "alt": "Il logo di How it Ends: un simbolo bianco tracciato a mano sopra una figura in rosso, su uno sfondo blu scuro con forme indistinte.",
         "width": 454,
         "height": 387,
         "caption": "Il logo di How it Ends."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/how-it-ends/cover.png",
+        "alt": "Una visuale in prima persona buia mostra un orsacchiotto in una stanza e il comando “F - Read”.",
+        "width": 1919,
+        "height": 1079,
+        "caption": "Schermata di How it Ends con un orsacchiotto e un comando di interazione."
       },
       {
         "kind": "image",
