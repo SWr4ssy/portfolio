@@ -190,6 +190,14 @@
       },
       {
         "kind": "image",
+        "src": "assets/projects/how-it-ends/logo.png",
+        "alt": "Il logo di How it Ends: un simbolo bianco tracciato a mano sopra una figura in rosso, su uno sfondo blu scuro con forme indistinte.",
+        "width": 454,
+        "height": 387,
+        "caption": "Il logo di How it Ends."
+      },
+      {
+        "kind": "image",
         "src": "assets/projects/how-it-ends/camera.png",
         "alt": "Una camera da letto al buio, illuminata solo dalla luce che entra dalla finestra, con una scrivania, una sedia e un letto.",
         "width": 347,

@@ -190,6 +190,14 @@
       },
       {
         "kind": "image",
+        "src": "assets/projects/how-it-ends/logo.png",
+        "alt": "The How it Ends logo: a hand-drawn white symbol over a figure in red, on a dark blue background with indistinct shapes.",
+        "width": 454,
+        "height": 387,
+        "caption": "The How it Ends logo."
+      },
+      {
+        "kind": "image",
         "src": "assets/projects/how-it-ends/camera.png",
         "alt": "A dark bedroom lit only by the light coming through the window, with a desk, a chair and a bed.",
         "width": 347,
