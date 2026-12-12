@@ -189,6 +189,14 @@
         "caption": "Schermata di How it Ends con un orsacchiotto e un comando di interazione."
       },
       {
+        "kind": "image",
+        "src": "assets/projects/how-it-ends/camera.png",
+        "alt": "Una camera da letto al buio, illuminata solo dalla luce che entra dalla finestra, con una scrivania, una sedia e un letto.",
+        "width": 347,
+        "height": 194,
+        "caption": "La camera da letto al buio, con la luce che filtra dalla finestra."
+      },
+      {
         "kind": "video",
         "src": "assets/projects/how-it-ends/gameplay-full.mp4",
         "title": "How it Ends — gameplay completo (audio temporaneamente omesso)",
@@ -247,6 +255,14 @@
         "width": 2550,
         "height": 1412,
         "caption": "Schermata di gioco di Star Race con un’astronave tra pianeti e ostacoli."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/star-race/gara-pianeti.webp",
+        "alt": "L’astronave del giocatore sfreccia tra due pianeti in pixel art, schivando barriere rosse, mine e asteroidi lungo i bordi del percorso.",
+        "width": 800,
+        "height": 499,
+        "caption": "In gara tra i pianeti, tra barriere e ostacoli."
       }
     ],
     "gameUrl": "https://luca-oropallo.itch.io/star-race",
@@ -301,6 +317,30 @@
         "width": 1120,
         "height": 630,
         "caption": "Schermata di Xenolith con una porta illuminata in un ambiente subacqueo buio."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/porta-buio.png",
+        "alt": "Un passaggio buio sott’acqua che si apre su una zona illuminata, con particelle sospese nell’acqua.",
+        "width": 347,
+        "height": 195,
+        "caption": "Un passaggio nel buio verso una zona illuminata."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/luce-lontana.png",
+        "alt": "Un corridoio subacqueo con riflessi di luce sul pavimento e una luce lontana in fondo.",
+        "width": 347,
+        "height": 195,
+        "caption": "Riflessi di luce sul fondale e una luce lontana."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/sfera-luce.png",
+        "alt": "Un percorso stretto che porta a una sfera di luce arancione in fondo a una sala buia.",
+        "width": 347,
+        "height": 195,
+        "caption": "Il percorso verso la sfera di luce."
       }
     ],
     "gameUrl": "https://lucabrunetti.itch.io/xenolith",

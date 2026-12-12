@@ -189,6 +189,14 @@
         "caption": "A screenshot from How it Ends showing a teddy bear and an interaction prompt."
       },
       {
+        "kind": "image",
+        "src": "assets/projects/how-it-ends/camera.png",
+        "alt": "A dark bedroom lit only by the light coming through the window, with a desk, a chair and a bed.",
+        "width": 347,
+        "height": 194,
+        "caption": "The dark bedroom, with light filtering through the window."
+      },
+      {
         "kind": "video",
         "src": "assets/projects/how-it-ends/gameplay-full.mp4",
         "title": "How it Ends — full gameplay (audio temporarily omitted)",
@@ -247,6 +255,14 @@
         "width": 2550,
         "height": 1412,
         "caption": "A Star Race gameplay screenshot showing a spaceship between planets and obstacles."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/star-race/gara-pianeti.webp",
+        "alt": "The player’s ship speeds between two pixel-art planets, dodging red barriers, mines and asteroids along the edges of the track.",
+        "width": 800,
+        "height": 499,
+        "caption": "Racing between planets, past barriers and obstacles."
       }
     ],
     "gameUrl": "https://luca-oropallo.itch.io/star-race",
@@ -301,6 +317,30 @@
         "width": 1120,
         "height": 630,
         "caption": "A Xenolith screenshot showing an illuminated doorway in a dark underwater setting."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/porta-buio.png",
+        "alt": "A dark underwater passage opening onto a lit area, with particles floating in the water.",
+        "width": 347,
+        "height": 195,
+        "caption": "A passage through the dark towards a lit area."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/luce-lontana.png",
+        "alt": "An underwater corridor with light reflections on the floor and a distant light at the end.",
+        "width": 347,
+        "height": 195,
+        "caption": "Light reflections on the seabed and a distant light."
+      },
+      {
+        "kind": "image",
+        "src": "assets/projects/xenolith/sfera-luce.png",
+        "alt": "A narrow path leading to an orange sphere of light at the end of a dark hall.",
+        "width": 347,
+        "height": 195,
+        "caption": "The path towards the sphere of light."
       }
     ],
     "gameUrl": "https://lucabrunetti.itch.io/xenolith",
