@@ -142,6 +142,24 @@
             "caption": "The scratch effect on the walls."
           }
         ]
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Walls finished",
+        "body": [
+          "Texturing the walls is complete: every wall in the room now has its worn surface, with cracks and signs of age.",
+          "The colours are not final yet: the palette may change after testing with Unity’s real lighting, since the in-game result can look very different from the preview."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/muri-completati.webp",
+            "alt": "The room seen from below with all the dark, worn walls, cracked plaster, a light window, the grey floor and the brown ceiling.",
+            "width": 1063,
+            "height": 910,
+            "caption": "The finished walls, waiting for the Unity lighting tests."
+          }
+        ]
       }
     ]
   },

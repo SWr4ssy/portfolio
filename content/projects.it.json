@@ -142,6 +142,24 @@
             "caption": "L’effetto dei graffi sulle pareti."
           }
         ]
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Muri completati",
+        "body": [
+          "Il texturing dei muri è completo: tutte le pareti della stanza hanno la loro superficie consumata, con crepe e segni del tempo.",
+          "I colori non sono ancora definitivi: la palette potrebbe cambiare dopo i test con le luci vere di Unity, perché il risultato in gioco può essere molto diverso dall’anteprima."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/muri-completati.webp",
+            "alt": "La stanza vista dal basso con tutte le pareti scure e consumate, crepe sull’intonaco, una finestra chiara, il pavimento grigio e il soffitto marrone.",
+            "width": 1063,
+            "height": 910,
+            "caption": "I muri completati, in attesa dei test con le luci di Unity."
+          }
+        ]
       }
     ]
   },
