@@ -170,6 +170,25 @@
             "caption": "First test with ceiling and skirting board: the texture near the window is broken by crooked UVs."
           }
         ]
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Walls, ceiling, floor and skirting boards ready",
+        "body": [
+          "The test room is complete: walls, ceiling, wooden floor and skirting boards are all ready and textured.",
+          "With every piece together the mood of the house is already showing: worn wallpaper, stains on the walls and a dark, lived-in wooden floor.",
+          "Next step: bring the room into Unity to test it under real lighting."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/stanza-completa.png",
+            "alt": "The room with walls, ceiling, floor and skirting boards",
+            "width": 812,
+            "height": 557,
+            "caption": "The complete room: wallpaper, floorboards and skirting boards in place."
+          }
+        ]
       }
     ]
   },

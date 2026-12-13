@@ -170,6 +170,25 @@
             "caption": "Primo test con soffitto e battiscopa: vicino alla finestra si vede la texture rotta dalle UV storte."
           }
         ]
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Muri, soffitto, pavimento e battiscopa pronti",
+        "body": [
+          "La stanza di prova è completa: muri, soffitto, pavimento in legno e battiscopa sono pronti e texturizzati.",
+          "Con tutti i pezzi insieme si vede già l'atmosfera della casa: carta da parati consumata, macchie sui muri e un parquet scuro e vissuto.",
+          "Prossimo passo: portare la stanza in Unity per provarla con la luce reale."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/stanza-completa.png",
+            "alt": "La stanza con muri, soffitto, pavimento e battiscopa",
+            "width": 812,
+            "height": 557,
+            "caption": "La stanza completa: carta da parati, parquet e battiscopa al loro posto."
+          }
+        ]
       }
     ]
   },
