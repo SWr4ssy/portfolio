@@ -173,11 +173,12 @@
       },
       {
         "date": "2026-12-13",
-        "title": "Walls, ceiling, floor and skirting boards ready",
+        "title": "Complete room and first lighting test in Unity",
         "body": [
           "The test room is complete: walls, ceiling, wooden floor and skirting boards are all ready and textured.",
           "With every piece together the mood of the house is already showing: worn wallpaper, stains on the walls and a dark, lived-in wooden floor.",
-          "Next step: bring the room into Unity to test it under real lighting."
+          "The room is now in Unity: development properly begins, starting with a baked lighting test.",
+          "Daylight comes in only through the windows and draws their shapes on the floor, while the rest of the room stays almost dark."
         ],
         "media": [
           {
@@ -187,6 +188,14 @@
             "width": 812,
             "height": 557,
             "caption": "The complete room: wallpaper, floorboards and skirting boards in place."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/test-luci-bake.webp",
+            "alt": "The room in Unity with light coming through the windows",
+            "width": 1709,
+            "height": 958,
+            "caption": "First baked lighting test in Unity: window light on the floor."
           }
         ]
       }

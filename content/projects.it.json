@@ -173,11 +173,12 @@
       },
       {
         "date": "2026-12-13",
-        "title": "Muri, soffitto, pavimento e battiscopa pronti",
+        "title": "Stanza completa e primo test delle luci in Unity",
         "body": [
           "La stanza di prova è completa: muri, soffitto, pavimento in legno e battiscopa sono pronti e texturizzati.",
           "Con tutti i pezzi insieme si vede già l'atmosfera della casa: carta da parati consumata, macchie sui muri e un parquet scuro e vissuto.",
-          "Prossimo passo: portare la stanza in Unity per provarla con la luce reale."
+          "La stanza è arrivata in Unity: inizia lo sviluppo vero e proprio, partendo da un test delle luci bake.",
+          "La luce del giorno entra solo dalle finestre e disegna le loro sagome sul pavimento, mentre il resto della stanza resta quasi al buio."
         ],
         "media": [
           {
@@ -187,6 +188,14 @@
             "width": 812,
             "height": 557,
             "caption": "La stanza completa: carta da parati, parquet e battiscopa al loro posto."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/test-luci-bake.webp",
+            "alt": "La stanza in Unity con la luce che entra dalle finestre",
+            "width": 1709,
+            "height": 958,
+            "caption": "Primo test delle luci bake in Unity: la luce delle finestre sul pavimento."
           }
         ]
       }
