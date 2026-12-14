@@ -205,7 +205,8 @@
         "body": [
           "Inizia lo sviluppo dei light shaft finti, i fasci di luce che entrano dalle finestre.",
           "Al posto di un effetto volumetrico in tempo reale uso delle mesh posizionate davanti a ogni finestra e inclinate come la luce del sole: costano pochissimo e funzionano anche con l'illuminazione baked.",
-          "Per ora le mesh sono solo la forma di base: il prossimo passo è il materiale, trasparente e additivo, che sfuma verso il pavimento."
+          "Ora i light shaft hanno il loro materiale: i fasci partono dalle finestre e arrivano fino alle macchie di luce sul pavimento.",
+          "Prossimi passi: un depth fade per ammorbidire i punti in cui i fasci toccano muri e pavimento, che ora sono troppo marcati, e un rumore per dare un po' di movimento alla luce. Dopo aggiungerò gruppi di particelle, come polvere che fluttua lungo i fasci."
         ],
         "media": [
           {
@@ -215,6 +216,14 @@
             "width": 1167,
             "height": 629,
             "caption": "Le mesh dei light shaft finti in Unity, ancora senza materiale."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/light-shafts.webp",
+            "alt": "La stanza in Unity con i light shaft che scendono dalle finestre fino al pavimento",
+            "width": 1708,
+            "height": 958,
+            "caption": "I light shaft finti con il materiale applicato."
           }
         ]
       }

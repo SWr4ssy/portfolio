@@ -205,7 +205,8 @@
         "body": [
           "Work begins on fake light shafts, the beams of light coming in through the windows.",
           "Instead of a real-time volumetric effect I'm using meshes placed in front of each window and angled like the sunlight: they cost almost nothing and work with baked lighting too.",
-          "For now the meshes are just the basic shape: the next step is the material, transparent and additive, fading out towards the floor."
+          "The light shafts now have their material: the beams start at the windows and reach the patches of light on the floor.",
+          "Next steps: a depth fade to soften the spots where the beams meet the walls and floor, which are too sharp right now, and some noise to give the light a bit of movement. After that I'll add groups of particles, like dust floating along the beams."
         ],
         "media": [
           {
@@ -215,6 +216,14 @@
             "width": 1167,
             "height": 629,
             "caption": "The fake light shaft meshes in Unity, still without a material."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/light-shafts.webp",
+            "alt": "The room in Unity with light shafts falling from the windows to the floor",
+            "width": 1708,
+            "height": 958,
+            "caption": "The fake light shafts with their material applied."
           }
         ]
       }
