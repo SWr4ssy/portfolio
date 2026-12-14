@@ -201,12 +201,13 @@
       },
       {
         "date": "2026-12-14",
-        "title": "First fake light shafts",
+        "title": "Light shafts: from meshes to raymarching",
         "body": [
           "Work begins on fake light shafts, the beams of light coming in through the windows.",
           "Instead of a real-time volumetric effect I'm using meshes placed in front of each window and angled like the sunlight: they cost almost nothing and work with baked lighting too.",
           "The light shafts now have their material: the beams start at the windows and reach the patches of light on the floor.",
-          "Next steps: a depth fade to soften the spots where the beams meet the walls and floor, which are too sharp right now, and some noise to give the light a bit of movement. After that I'll add groups of particles, like dust floating along the beams."
+          "Next steps: a depth fade to soften the spots where the beams meet the walls and floor, which are too sharp right now, and some noise to give the light a bit of movement. After that I'll add groups of particles, like dust floating along the beams.",
+          "In the end I added real light shafts using raymarching: the light coming in through the windows now shows up in the air of the room as a volume, instead of being drawn on meshes."
         ],
         "media": [
           {
@@ -224,6 +225,22 @@
             "width": 1708,
             "height": 958,
             "caption": "The fake light shafts with their material applied."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/raymarching-finestre.webp",
+            "alt": "The raymarched light shafts seen towards the windows",
+            "width": 1172,
+            "height": 656,
+            "caption": "Raymarched light shafts: window light becomes a volume in the air."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/raymarching-stanza.png",
+            "alt": "The room with raymarched light shafts seen from the doorway",
+            "width": 1167,
+            "height": 657,
+            "caption": "The room seen from the doorway with the new light shafts."
           }
         ]
       }
