@@ -198,6 +198,25 @@
             "caption": "First baked lighting test in Unity: window light on the floor."
           }
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "title": "First fake light shafts",
+        "body": [
+          "Work begins on fake light shafts, the beams of light coming in through the windows.",
+          "Instead of a real-time volumetric effect I'm using meshes placed in front of each window and angled like the sunlight: they cost almost nothing and work with baked lighting too.",
+          "For now the meshes are just the basic shape: the next step is the material, transparent and additive, fading out towards the floor."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/light-shafts-mesh.png",
+            "alt": "The light shaft meshes in front of the windows in the Unity scene",
+            "width": 1167,
+            "height": 629,
+            "caption": "The fake light shaft meshes in Unity, still without a material."
+          }
+        ]
       }
     ]
   },

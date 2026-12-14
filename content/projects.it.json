@@ -198,6 +198,25 @@
             "caption": "Primo test delle luci bake in Unity: la luce delle finestre sul pavimento."
           }
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "title": "Primi light shaft finti",
+        "body": [
+          "Inizia lo sviluppo dei light shaft finti, i fasci di luce che entrano dalle finestre.",
+          "Al posto di un effetto volumetrico in tempo reale uso delle mesh posizionate davanti a ogni finestra e inclinate come la luce del sole: costano pochissimo e funzionano anche con l'illuminazione baked.",
+          "Per ora le mesh sono solo la forma di base: il prossimo passo è il materiale, trasparente e additivo, che sfuma verso il pavimento."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/light-shafts-mesh.png",
+            "alt": "Le mesh dei light shaft davanti alle finestre nella scena di Unity",
+            "width": 1167,
+            "height": 629,
+            "caption": "Le mesh dei light shaft finti in Unity, ancora senza materiale."
+          }
+        ]
       }
     ]
   },
