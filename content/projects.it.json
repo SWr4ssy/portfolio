@@ -45,6 +45,27 @@
       "Progettazione del gioco e delle meccaniche.",
       "Modellazione degli ambienti in Blender e creazione dei materiali.",
       "Programmazione in C# del sistema di interazione."
+    ],
+    "devlog": [
+      {
+        "date": "2026-12-16",
+        "title": "Il primo documento: il one pager",
+        "body": [
+          "Abscission riparte da qui: ho scritto il one pager, un documento breve per presentare idea, trama e concept agli altri due membri del team.",
+          "Il gioco sarà un horror narrativo in prima persona per PC, da 30-60 minuti, sviluppato in Unity HDRP da tre persone in tre mesi.",
+          "Le emozioni da trasmettere sono ipocondria, ansia, lutto e malinconia. Il core loop è semplice: inizia il capitolo, risolvi l'enigma, supera la malattia."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/one-pager-it.png",
+            "alt": "One pager di Abscission con idea, emozioni, trama, core loop e reference grafiche",
+            "width": 1400,
+            "height": 1812,
+            "caption": "Il one pager di Abscission."
+          }
+        ]
+      }
     ]
   },
   {

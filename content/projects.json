@@ -45,6 +45,27 @@
       "Game and mechanics design.",
       "Modelling the environments in Blender and creating the materials.",
       "C# programming of the interaction system."
+    ],
+    "devlog": [
+      {
+        "date": "2026-12-16",
+        "title": "The first document: the one pager",
+        "body": [
+          "Abscission starts again from here: I wrote the one pager, a short document to present the idea, plot and concept to the other two team members.",
+          "The game will be a first-person narrative horror for PC, 30–60 minutes long, developed in Unity HDRP by three people in three months.",
+          "The emotions to convey are hypochondria, anxiety, grief and melancholy. The core loop is simple: start the chapter, solve the puzzle, overcome the illness."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/one-pager-en.png",
+            "alt": "Abscission one pager with idea, emotions, plot, core loop and visual references",
+            "width": 1400,
+            "height": 1812,
+            "caption": "The Abscission one pager."
+          }
+        ]
+      }
     ]
   },
   {
