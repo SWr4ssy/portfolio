@@ -53,7 +53,8 @@
         "body": [
           "Abscission starts again from here: I wrote the one pager, a short document to present the idea, plot and concept to the other two team members.",
           "The game will be a first-person narrative horror for PC, 30–60 minutes long, developed in Unity HDRP by three people in three months.",
-          "The emotions to convey are hypochondria, anxiety, grief and melancholy. The core loop is simple: start the chapter, solve the puzzle, overcome the illness."
+          "The emotions to convey are hypochondria, anxiety, grief and melancholy. The core loop is simple: start the chapter, solve the puzzle, overcome the illness.",
+          "The main inspirations are the OD – Knock trailer, P.T., Visage and Luto."
         ],
         "media": [
           {
@@ -62,7 +63,7 @@
             "alt": "Abscission one pager with idea, emotions, plot, core loop and visual references",
             "width": 1400,
             "height": 1812,
-            "caption": "The Abscission one pager."
+            "caption": "The Abscission one pager. The visual references at the bottom are images from other games, used as inspiration: all rights belong to their respective owners."
           }
         ]
       }
