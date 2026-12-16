@@ -5,21 +5,28 @@
     "title": "Abscission",
     "classification": "in-development",
     "status": "In development",
-    "summary": "My most ambitious personal project, in development in Unity 6. I document its progress step by step in this devlog.",
+    "summary": "A first-person horror game about hypochondria and the fear of death, aiming for photorealistic graphics. In development in Unity HDRP.",
     "overview": [
-      "Abscission is the game I am working on right now as a personal project: I handle its design, environments and C# programming.",
-      "I chose to document development in a public devlog: every step forward is added below, with what I did and what I learned."
+      "Abscission is a first-person horror game in which I want to experiment with photorealistic graphics.",
+      "The protagonist, marked by loss in the family, suffers from severe hypochondria and lives every day in anxiety, with increasingly frequent intrusive thoughts. The fear comes from the deaths of their relatives: their grandfather at 37 and their mother at 38, from very similar illnesses, and lastly their grandmother, at 69.",
+      "Day after day they isolate themselves more and more, until they slip into a state of confusion. Through music boxes they try to keep their health and anxiety under control, and to push away the fear of death, which takes the form of an Entity in the game."
     ],
     "role": "Personal project · Design, environments and development",
     "tags": [
       "Personal project",
-      "Unity 6",
+      "Horror",
+      "First person",
+      "Unity HDRP",
       "C#"
     ],
     "facts": [
       {
+        "label": "Genre",
+        "value": "First-person horror"
+      },
+      {
         "label": "Engine",
-        "value": "Unity 6"
+        "value": "Unity 6 (HDRP)"
       },
       {
         "label": "Language",
@@ -36,214 +43,8 @@
     ],
     "contributions": [
       "Game and mechanics design.",
-      "Modelling the house interiors in Blender and creating the materials.",
+      "Modelling the environments in Blender and creating the materials.",
       "C# programming of the interaction system."
-    ],
-    "devlog": [
-      {
-        "date": "2026-11-11",
-        "title": "Kick-off: project setup",
-        "body": [
-          "I created the project in Unity 6 and set up the basics: folder structure, the new Input System and a GitHub repository to track every change.",
-          "I also imported a first library of footsteps on wood, which I will use for player movement."
-        ]
-      },
-      {
-        "date": "2026-11-12",
-        "title": "A dedicated test scene",
-        "body": [
-          "I built a dedicated scene (Test_Mechanic) where I try mechanics one at a time before moving them into the real level.",
-          "First interaction system in C#: a ray cast from the player camera detects interactive objects within a set distance."
-        ]
-      },
-      {
-        "date": "2026-12-02",
-        "title": "The living room takes shape",
-        "body": [
-          "I modelled the living room of the house in Blender and imported it into Unity.",
-          "I created the floor, wall, ceiling and moulding materials, with colour, metallic and normal maps, and placed the room in the test scene."
-        ]
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Every wall of the house, plus door and windows",
-        "body": [
-          "I finished all the walls of the house in Blender, with the openings for doors and windows already in place.",
-          "I modelled the front door and a window model designed to be reused in every other opening, keeping the house consistent and lighter to manage.",
-          "I tidied up the wall UVs, scaling them evenly so textures will have the same density on every wall, with no stretching once I move on to texturing."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-esterno.png",
-            "alt": "Top-down Blender view of the house without a ceiling: outer walls, window openings and the door at the back.",
-            "width": 1043,
-            "height": 818,
-            "caption": "The wall structure with openings for doors and windows."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-interno.png",
-            "alt": "Interior of the house in Blender with the tiled floor, the skirting board and a window model on the wall.",
-            "width": 1472,
-            "height": 854,
-            "caption": "The interior with the reusable window model."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/porta.png",
-            "alt": "Corner of the room in Blender with the modelled front door, frame and handle.",
-            "width": 835,
-            "height": 688,
-            "caption": "The front door."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/uv-muri.png",
-            "alt": "Blender UV editor next to the 3D view of the walls in Edit Mode, with evenly scaled UV islands.",
-            "width": 1577,
-            "height": 953,
-            "caption": "Wall UVs scaled for an even texture density."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Texturing the house begins",
-        "body": [
-          "With the wall UVs ready, I started giving the house its look: the walls now have a worn patterned wallpaper over cracked plaster, and the skirting board has its own light material.",
-          "Later in the day I extended the work to every wall of the room, so the wall material is consistent from any angle, and the window and door also got a first light material.",
-          "Then I added a scratch effect to the walls, to make them look lived-in and worn by time.",
-          "Next steps: small patches of mould and dust on the walls, then the floor and ceiling, which are still placeholders."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/texturing-stanza.webp",
-            "alt": "An empty room with walls covered in dark patterned wallpaper and cracked plaster, a light skirting board, a grey floor and a brown ceiling not yet textured.",
-            "width": 1228,
-            "height": 914,
-            "caption": "The first wall materials: worn wallpaper and cracked plaster."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/texturing-muri.png",
-            "alt": "Top-down view of the room without a ceiling: every wall has the dark wallpaper, with the light-coloured window and door and the grey floor.",
-            "width": 918,
-            "height": 879,
-            "caption": "Every wall of the room with the new material, plus the window and door."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-graffi.png",
-            "alt": "Top-down view of the room without a ceiling: the dark patterned walls show scratches and cracks, with the light door and window.",
-            "width": 921,
-            "height": 912,
-            "caption": "The scratch effect on the walls."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-12",
-        "title": "Walls finished",
-        "body": [
-          "Texturing the walls is complete: every wall in the room now has its worn surface, with cracks and signs of age.",
-          "The colours are not final yet: the palette may change after testing with Unity’s real lighting, since the in-game result can look very different from the preview.",
-          "Later I ran a first test with the wooden ceiling and the skirting board.",
-          "The test helped me find some mistakes: a few UVs were not laid out straight, so the texture breaks, especially around the window. I will fix them before moving on."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-completati.webp",
-            "alt": "The room seen from below with all the dark, worn walls, cracked plaster, a light window, the grey floor and the brown ceiling.",
-            "width": 1063,
-            "height": 910,
-            "caption": "The finished walls, waiting for the Unity lighting tests."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/test-soffitto.png",
-            "alt": "The room with the wooden plank ceiling, the dark skirting board, the patterned walls and the door; near the window the frame texture looks broken.",
-            "width": 1010,
-            "height": 910,
-            "caption": "First test with ceiling and skirting board: the texture near the window is broken by crooked UVs."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-13",
-        "title": "Complete room and first lighting test in Unity",
-        "body": [
-          "The test room is complete: walls, ceiling, wooden floor and skirting boards are all ready and textured.",
-          "With every piece together the mood of the house is already showing: worn wallpaper, stains on the walls and a dark, lived-in wooden floor.",
-          "The room is now in Unity: development properly begins, starting with a baked lighting test.",
-          "Daylight comes in only through the windows and draws their shapes on the floor, while the rest of the room stays almost dark."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/stanza-completa.png",
-            "alt": "The room with walls, ceiling, floor and skirting boards",
-            "width": 812,
-            "height": 557,
-            "caption": "The complete room: wallpaper, floorboards and skirting boards in place."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/test-luci-bake.webp",
-            "alt": "The room in Unity with light coming through the windows",
-            "width": 1709,
-            "height": 958,
-            "caption": "First baked lighting test in Unity: window light on the floor."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-14",
-        "title": "Light shafts: from meshes to raymarching",
-        "body": [
-          "Work begins on fake light shafts, the beams of light coming in through the windows.",
-          "Instead of a real-time volumetric effect I'm using meshes placed in front of each window and angled like the sunlight: they cost almost nothing and work with baked lighting too.",
-          "The light shafts now have their material: the beams start at the windows and reach the patches of light on the floor.",
-          "Next steps: a depth fade to soften the spots where the beams meet the walls and floor, which are too sharp right now, and some noise to give the light a bit of movement. After that I'll add groups of particles, like dust floating along the beams.",
-          "In the end I added real light shafts using raymarching: the light coming in through the windows now shows up in the air of the room as a volume, instead of being drawn on meshes."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/light-shafts-mesh.png",
-            "alt": "The light shaft meshes in front of the windows in the Unity scene",
-            "width": 1167,
-            "height": 629,
-            "caption": "The fake light shaft meshes in Unity, still without a material."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/light-shafts.webp",
-            "alt": "The room in Unity with light shafts falling from the windows to the floor",
-            "width": 1708,
-            "height": 958,
-            "caption": "The fake light shafts with their material applied."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/raymarching-finestre.webp",
-            "alt": "The raymarched light shafts seen towards the windows",
-            "width": 1172,
-            "height": 656,
-            "caption": "Raymarched light shafts: window light becomes a volume in the air."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/raymarching-stanza.png",
-            "alt": "The room with raymarched light shafts seen from the doorway",
-            "width": 1167,
-            "height": 657,
-            "caption": "The room seen from the doorway with the new light shafts."
-          }
-        ]
-      }
     ]
   },
   {

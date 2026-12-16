@@ -5,21 +5,28 @@
     "title": "Abscission",
     "classification": "in-development",
     "status": "In sviluppo",
-    "summary": "Il mio progetto personale più ambizioso, in sviluppo in Unity 6. Ne racconto la crescita passo dopo passo in questo diario.",
+    "summary": "Un horror in prima persona sull'ipocondria e sulla paura della morte, con una grafica che punta al fotorealismo. In sviluppo in Unity HDRP.",
     "overview": [
-      "Abscission è il gioco a cui sto lavorando adesso come progetto personale: ne curo il design, gli ambienti e la programmazione in C#.",
-      "Ho scelto di raccontarne lo sviluppo in un diario pubblico: ogni passo avanti viene aggiunto qui sotto, con quello che ho fatto e cosa ho imparato."
+      "Abscission è un horror in prima persona in cui voglio sperimentare una grafica fotorealistica.",
+      "Il protagonista, segnato dai lutti in famiglia, soffre di una forte ipocondria e vive ogni giorno nell'ansia, con pensieri intrusivi sempre più frequenti. La sua paura nasce dalla morte dei suoi parenti: il nonno a 37 anni e la madre a 38, per malattie molto simili, e per ultima la nonna, a 69.",
+      "Giorno dopo giorno si isola sempre di più, fino a scivolare in uno stato confusionale. Attraverso dei carillon cerca di tenere sotto controllo la propria salute e l'ansia, e di allontanare la paura della morte, che nel gioco prende la forma di un'Entità."
     ],
     "role": "Progetto personale · Design, ambienti e sviluppo",
     "tags": [
       "Progetto personale",
-      "Unity 6",
+      "Horror",
+      "Prima persona",
+      "Unity HDRP",
       "C#"
     ],
     "facts": [
       {
+        "label": "Genere",
+        "value": "Horror in prima persona"
+      },
+      {
         "label": "Motore",
-        "value": "Unity 6"
+        "value": "Unity 6 (HDRP)"
       },
       {
         "label": "Linguaggio",
@@ -36,214 +43,8 @@
     ],
     "contributions": [
       "Progettazione del gioco e delle meccaniche.",
-      "Modellazione degli interni della casa in Blender e creazione dei materiali.",
+      "Modellazione degli ambienti in Blender e creazione dei materiali.",
       "Programmazione in C# del sistema di interazione."
-    ],
-    "devlog": [
-      {
-        "date": "2026-11-11",
-        "title": "Si parte: setup del progetto",
-        "body": [
-          "Ho creato il progetto in Unity 6 e impostato la struttura di base: cartelle, nuovo Input System e repository su GitHub per tenere traccia di ogni modifica.",
-          "Ho importato anche una prima libreria di suoni di passi su legno, che userò per il movimento del giocatore."
-        ]
-      },
-      {
-        "date": "2026-11-12",
-        "title": "Una scena dedicata ai test",
-        "body": [
-          "Ho preparato una scena apposta (Test_Mechanic) dove provo le meccaniche una alla volta, prima di portarle nel livello vero.",
-          "Primo sistema di interazione in C#: dalla telecamera del giocatore parte un raggio che riconosce gli oggetti interattivi entro una certa distanza."
-        ]
-      },
-      {
-        "date": "2026-12-02",
-        "title": "Il salotto prende forma",
-        "body": [
-          "Ho modellato il salotto della casa in Blender e l’ho importato in Unity.",
-          "Ho creato i materiali di pavimento, pareti, soffitto e modanature, con mappe di colore, metallicità e normal map, e ho inserito la stanza nella scena di test."
-        ]
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Tutti i muri della casa, porta e finestre",
-        "body": [
-          "Ho completato in Blender tutti i muri della casa, con le aperture già pronte per porte e finestre.",
-          "Ho modellato la porta d’ingresso e un modello di finestra pensato per essere riutilizzato in tutte le altre aperture, così la casa resta coerente e più leggera da gestire.",
-          "Ho sistemato l’UV dei muri scalandola in modo uniforme: le texture avranno la stessa densità su ogni parete, senza stiramenti quando passerò al texturing."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-esterno.png",
-            "alt": "Vista dall’alto in Blender della casa senza soffitto: muri esterni, aperture delle finestre e la porta in fondo.",
-            "width": 1043,
-            "height": 818,
-            "caption": "La struttura dei muri con le aperture per porte e finestre."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-interno.png",
-            "alt": "Interno della casa in Blender con il pavimento a piastrelle, il battiscopa e un modello di finestra sulla parete.",
-            "width": 1472,
-            "height": 854,
-            "caption": "L’interno con il modello di finestra riutilizzabile."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/porta.png",
-            "alt": "Angolo della stanza in Blender con la porta d’ingresso modellata, cornice e maniglia.",
-            "width": 835,
-            "height": 688,
-            "caption": "La porta d’ingresso."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/uv-muri.png",
-            "alt": "Editor UV di Blender accanto alla vista 3D dei muri in Edit Mode, con le isole UV scalate in modo uniforme.",
-            "width": 1577,
-            "height": 953,
-            "caption": "L’UV dei muri scalata per una densità uniforme delle texture."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-11",
-        "title": "Inizia il texturing della casa",
-        "body": [
-          "Con l’UV dei muri pronta ho cominciato a dare un aspetto alla casa: sulle pareti c’è una carta da parati a motivi, consumata e con l’intonaco crepato, e il battiscopa ha il suo materiale chiaro.",
-          "Più avanti nella giornata ho esteso il lavoro a tutti i muri della stanza, così il materiale delle pareti è uniforme da ogni angolazione, e anche la finestra e la porta hanno un primo materiale chiaro.",
-          "Poi ho aggiunto sulle pareti un effetto di graffi, per farle sembrare vissute e rovinate dal tempo.",
-          "Prossimi passi: piccole zone di muffa e polvere sui muri, poi il pavimento e il soffitto, che sono ancora provvisori."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/texturing-stanza.webp",
-            "alt": "Una stanza vuota con le pareti rivestite da carta da parati scura a motivi e intonaco crepato, battiscopa chiaro, pavimento grigio e soffitto marrone ancora senza texture.",
-            "width": 1228,
-            "height": 914,
-            "caption": "I primi materiali sulle pareti: carta da parati consumata e intonaco crepato."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/texturing-muri.png",
-            "alt": "Vista dall’alto della stanza senza soffitto: tutte le pareti hanno la carta da parati scura, con la finestra e la porta dal materiale chiaro e il pavimento grigio.",
-            "width": 918,
-            "height": 879,
-            "caption": "Tutti i muri della stanza con il nuovo materiale, insieme a finestra e porta."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-graffi.png",
-            "alt": "Vista dall’alto della stanza senza soffitto: le pareti scure a motivi mostrano graffi e crepe, con porta e finestra chiare.",
-            "width": 921,
-            "height": 912,
-            "caption": "L’effetto dei graffi sulle pareti."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-12",
-        "title": "Muri completati",
-        "body": [
-          "Il texturing dei muri è completo: tutte le pareti della stanza hanno la loro superficie consumata, con crepe e segni del tempo.",
-          "I colori non sono ancora definitivi: la palette potrebbe cambiare dopo i test con le luci vere di Unity, perché il risultato in gioco può essere molto diverso dall’anteprima.",
-          "Più tardi ho fatto un primo test con il soffitto in legno e il battiscopa.",
-          "Il test è servito a trovare degli errori: alcune UV non erano posizionate dritte e la texture si rompe, soprattutto vicino alla finestra. Le sistemerò prima di andare avanti."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/muri-completati.webp",
-            "alt": "La stanza vista dal basso con tutte le pareti scure e consumate, crepe sull’intonaco, una finestra chiara, il pavimento grigio e il soffitto marrone.",
-            "width": 1063,
-            "height": 910,
-            "caption": "I muri completati, in attesa dei test con le luci di Unity."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/test-soffitto.png",
-            "alt": "La stanza con il soffitto in assi di legno, il battiscopa scuro, le pareti a motivi e la porta; vicino alla finestra la texture della cornice appare rotta.",
-            "width": 1010,
-            "height": 910,
-            "caption": "Primo test con soffitto e battiscopa: vicino alla finestra si vede la texture rotta dalle UV storte."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-13",
-        "title": "Stanza completa e primo test delle luci in Unity",
-        "body": [
-          "La stanza di prova è completa: muri, soffitto, pavimento in legno e battiscopa sono pronti e texturizzati.",
-          "Con tutti i pezzi insieme si vede già l'atmosfera della casa: carta da parati consumata, macchie sui muri e un parquet scuro e vissuto.",
-          "La stanza è arrivata in Unity: inizia lo sviluppo vero e proprio, partendo da un test delle luci bake.",
-          "La luce del giorno entra solo dalle finestre e disegna le loro sagome sul pavimento, mentre il resto della stanza resta quasi al buio."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/stanza-completa.png",
-            "alt": "La stanza con muri, soffitto, pavimento e battiscopa",
-            "width": 812,
-            "height": 557,
-            "caption": "La stanza completa: carta da parati, parquet e battiscopa al loro posto."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/test-luci-bake.webp",
-            "alt": "La stanza in Unity con la luce che entra dalle finestre",
-            "width": 1709,
-            "height": 958,
-            "caption": "Primo test delle luci bake in Unity: la luce delle finestre sul pavimento."
-          }
-        ]
-      },
-      {
-        "date": "2026-12-14",
-        "title": "Light shaft: dalle mesh al raymarching",
-        "body": [
-          "Inizia lo sviluppo dei light shaft finti, i fasci di luce che entrano dalle finestre.",
-          "Al posto di un effetto volumetrico in tempo reale uso delle mesh posizionate davanti a ogni finestra e inclinate come la luce del sole: costano pochissimo e funzionano anche con l'illuminazione baked.",
-          "Ora i light shaft hanno il loro materiale: i fasci partono dalle finestre e arrivano fino alle macchie di luce sul pavimento.",
-          "Prossimi passi: un depth fade per ammorbidire i punti in cui i fasci toccano muri e pavimento, che ora sono troppo marcati, e un rumore per dare un po' di movimento alla luce. Dopo aggiungerò gruppi di particelle, come polvere che fluttua lungo i fasci.",
-          "Alla fine ho aggiunto dei veri light shaft grazie al raymarching: la luce che entra dalle finestre si vede nell'aria della stanza come un volume, invece di essere disegnata su delle mesh."
-        ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/light-shafts-mesh.png",
-            "alt": "Le mesh dei light shaft davanti alle finestre nella scena di Unity",
-            "width": 1167,
-            "height": 629,
-            "caption": "Le mesh dei light shaft finti in Unity, ancora senza materiale."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/light-shafts.webp",
-            "alt": "La stanza in Unity con i light shaft che scendono dalle finestre fino al pavimento",
-            "width": 1708,
-            "height": 958,
-            "caption": "I light shaft finti con il materiale applicato."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/raymarching-finestre.webp",
-            "alt": "I light shaft in raymarching visti verso le finestre",
-            "width": 1172,
-            "height": 656,
-            "caption": "I light shaft in raymarching: la luce delle finestre diventa un volume nell'aria."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/raymarching-stanza.png",
-            "alt": "La stanza con i light shaft in raymarching vista dall'ingresso",
-            "width": 1167,
-            "height": 657,
-            "caption": "La stanza vista dall'ingresso con i nuovi light shaft."
-          }
-        ]
-      }
     ]
   },
   {
