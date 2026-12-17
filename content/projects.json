@@ -66,6 +66,45 @@
             "caption": "The Abscission one pager. The visual references at the bottom are images from other games, used as inspiration: all rights belong to their respective owners."
           }
         ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "High vision: story and mechanics",
+        "body": [
+          "After the one pager I wrote the high vision for Abscission: a short introduction to the narrative side and to all the gameplay mechanics.",
+          "The protagonist wakes up at home in a deep state of confusion and has to face memories of the past and the fear of death, which appears in the form of a family member.",
+          "Chapters: three mini chapters tell the story of the protagonist's relatives. Each one begins when the player finds and picks up a specific object, has its own scripted events and ends when the puzzle is solved.",
+          "Interaction: objects around the house can be picked up, rotated and examined, and documents can be read. Some are decorative, others tell the story of the protagonist's family.",
+          "Music boxes: they are the heart of the gameplay and are used to solve the puzzles. Opening one can calm the protagonist or make things worse, so every choice is a risk.",
+          "Hypochondria level: it rises or falls depending on the music boxes opened, and heartbeat and breathing change with it. If it reaches the limit, the Entity kills the player.",
+          "This document is the starting point: the mechanics may change or be refined during development."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/high-vision-capitoli.png",
+            "alt": "High vision page about the chapters mechanic, in Italian",
+            "width": 1200,
+            "height": 1553,
+            "caption": "High vision: chapters (document in Italian)."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/high-vision-interazione.png",
+            "alt": "High vision page about the interaction mechanic, in Italian",
+            "width": 1200,
+            "height": 1553,
+            "caption": "High vision: object interaction (document in Italian)."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/high-vision-ipocondria.png",
+            "alt": "High vision page about the hypochondria level, in Italian",
+            "width": 1200,
+            "height": 1553,
+            "caption": "High vision: hypochondria level (document in Italian)."
+          }
+        ]
       }
     ]
   },

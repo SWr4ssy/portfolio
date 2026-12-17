@@ -66,6 +66,45 @@
             "caption": "Il one pager di Abscission. Le reference grafiche in basso sono immagini di altri giochi, usate come ispirazione: i diritti sono dei rispettivi autori."
           }
         ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "High vision: storia e meccaniche",
+        "body": [
+          "Dopo il one pager ho scritto l'high vision di Abscission: una breve introduzione alla parte narrativa e a tutte le meccaniche di gioco.",
+          "Il protagonista si risveglia in casa sua in un forte stato confusionale e deve affrontare i ricordi del passato e la paura della morte, che si manifesta con l'aspetto di uno dei suoi familiari.",
+          "Capitoli: tre mini capitoli raccontano la storia dei suoi parenti. Ognuno inizia quando il giocatore trova e raccoglie un oggetto preciso, ha eventi scriptati tutti suoi e finisce quando il puzzle è risolto.",
+          "Interazione: gli oggetti della casa si possono raccogliere, ruotare ed esaminare, e i documenti si possono leggere. Alcuni sono decorativi, altri raccontano la famiglia del protagonista.",
+          "Carillon: sono il cuore del gameplay e servono a risolvere i puzzle. Aprirne uno può calmare il protagonista oppure peggiorare il suo stato, quindi ogni scelta è un rischio.",
+          "Livello di ipocondria: sale o scende in base ai carillon aperti, e con lui cambiano il battito cardiaco e il respiro. Se arriva al limite, l'Entità uccide il giocatore.",
+          "Questo documento è la base di partenza: durante lo sviluppo le meccaniche potranno cambiare o essere perfezionate."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/high-vision-capitoli.png",
+            "alt": "Pagina dell'high vision sulla meccanica dei capitoli",
+            "width": 1200,
+            "height": 1553,
+            "caption": "High vision: i capitoli."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/high-vision-interazione.png",
+            "alt": "Pagina dell'high vision sulla meccanica di interazione",
+            "width": 1200,
+            "height": 1553,
+            "caption": "High vision: l'interazione con gli oggetti."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/high-vision-ipocondria.png",
+            "alt": "Pagina dell'high vision sul livello di ipocondria",
+            "width": 1200,
+            "height": 1553,
+            "caption": "High vision: il livello di ipocondria."
+          }
+        ]
       }
     ]
   },
