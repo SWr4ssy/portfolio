@@ -79,32 +79,55 @@
           "Livello di ipocondria: sale o scende in base ai carillon aperti, e con lui cambiano il battito cardiaco e il respiro. Se arriva al limite, l'Entità uccide il giocatore.",
           "Questo documento è la base di partenza: durante lo sviluppo le meccaniche potranno cambiare o essere perfezionate."
         ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/high-vision-capitoli.png",
-            "alt": "Pagina dell'high vision sulla meccanica dei capitoli",
-            "width": 1200,
-            "height": 1553,
-            "caption": "High vision: i capitoli."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/high-vision-interazione.png",
-            "alt": "Pagina dell'high vision sulla meccanica di interazione",
-            "width": 1200,
-            "height": 1553,
-            "caption": "High vision: l'interazione con gli oggetti."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/high-vision-ipocondria.png",
-            "alt": "Pagina dell'high vision sul livello di ipocondria",
-            "width": 1200,
-            "height": 1553,
-            "caption": "High vision: il livello di ipocondria."
-          }
-        ]
+        "spoiler": {
+          "title": "Attenzione spoiler: leggi l'high vision completo",
+          "warning": "Il documento rivela dettagli importanti sulla storia e sui puzzle di Abscission. Apri solo se vuoi conoscerli prima di giocare.",
+          "body": [
+            "Clicca su una pagina per aprirla a dimensione intera."
+          ],
+          "media": [
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-panoramica.png",
+              "alt": "Pagina 1 dell'high vision di Abscission: concept e narrativa",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, pagina 1: concept e narrativa."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-capitoli.png",
+              "alt": "Pagina 2 dell'high vision di Abscission: i capitoli",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, pagina 2: i capitoli."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-interazione.png",
+              "alt": "Pagina 3 dell'high vision di Abscission: l'interazione con gli oggetti",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, pagina 3: l'interazione con gli oggetti."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-carillon.png",
+              "alt": "Pagina 4 dell'high vision di Abscission: i carillon",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, pagina 4: i carillon."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-ipocondria.png",
+              "alt": "Pagina 5 dell'high vision di Abscission: il livello di ipocondria",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, pagina 5: il livello di ipocondria."
+            }
+          ]
+        }
       }
     ]
   },

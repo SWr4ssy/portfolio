@@ -79,32 +79,57 @@
           "Hypochondria level: it rises or falls depending on the music boxes opened, and heartbeat and breathing change with it. If it reaches the limit, the Entity kills the player.",
           "This document is the starting point: the mechanics may change or be refined during development."
         ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/high-vision-capitoli.png",
-            "alt": "High vision page about the chapters mechanic, in Italian",
-            "width": 1200,
-            "height": 1553,
-            "caption": "High vision: chapters (document in Italian)."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/high-vision-interazione.png",
-            "alt": "High vision page about the interaction mechanic, in Italian",
-            "width": 1200,
-            "height": 1553,
-            "caption": "High vision: object interaction (document in Italian)."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/high-vision-ipocondria.png",
-            "alt": "High vision page about the hypochondria level, in Italian",
-            "width": 1200,
-            "height": 1553,
-            "caption": "High vision: hypochondria level (document in Italian)."
-          }
-        ]
+        "spoiler": {
+          "title": "Spoiler warning: read the full high vision",
+          "warning": "The document reveals important details about the story and puzzles of Abscission. Open it only if you want to know them before playing.",
+          "body": [
+            "The document is in Italian: click a page to open it full size. These are the parts not covered in the summary above.",
+            "Story: some of the music boxes actually contain the diseased organs of the relatives the protagonist has lost, and slowly bring them back to reality.",
+            "Goal: the player has to collect all three organs hidden in the music boxes, which sit on a piece of furniture in the main room. Music boxes are picked up with E and opened with F; each one gives a buff with reassuring objects or a debuff with disturbing ones."
+          ],
+          "media": [
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-panoramica.png",
+              "alt": "Page 1 of the Abscission high vision, in Italian: concept and story",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, page 1: concept and story (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-capitoli.png",
+              "alt": "Page 2 of the Abscission high vision, in Italian: chapters",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, page 2: chapters (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-interazione.png",
+              "alt": "Page 3 of the Abscission high vision, in Italian: object interaction",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, page 3: object interaction (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-carillon.png",
+              "alt": "Page 4 of the Abscission high vision, in Italian: music boxes",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, page 4: music boxes (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-ipocondria.png",
+              "alt": "Page 5 of the Abscission high vision, in Italian: hypochondria level",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision, page 5: hypochondria level (document in Italian)."
+            }
+          ]
+        }
       }
     ]
   },

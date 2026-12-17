@@ -1,6 +1,6 @@
 import { createMedia } from './media.mjs';
 import { pageUrl } from './urls.mjs';
-import { createHeroMedia } from './hero-media.mjs?v=restyle-15';
+import { createHeroMedia } from './hero-media.mjs?v=restyle-16';
 
 function el(doc, tag, text, className) {
   const node = doc.createElement(tag);
@@ -86,6 +86,37 @@ function devlogProject(projects) {
   return Array.isArray(projects) ? projects.find(project => project.classification === 'in-development' && project.devlog?.length) ?? null : null;
 }
 
+function devlogGallery(doc, items, ui, baseUrl) {
+  const gallery = el(doc, 'div', undefined, 'devlog-entry__media');
+  for (const media of items) gallery.append(createMedia(doc, media, ui, baseUrl));
+  return gallery;
+}
+
+// Chiuso di default: il contenuto viene creato solo quando il visitatore lo apre.
+function spoilerBlock(doc, spoiler, ui, baseUrl) {
+  const details = el(doc, 'details', undefined, 'spoiler');
+  const summary = el(doc, 'summary', undefined, 'spoiler__summary');
+  summary.append(el(doc, 'strong', spoiler.title, 'spoiler__title'), el(doc, 'span', spoiler.warning, 'spoiler__warning'));
+  details.append(summary);
+  details.addEventListener('toggle', () => {
+    const content = el(doc, 'div', undefined, 'spoiler__content');
+    paragraphList(doc, content, spoiler.body);
+    const gallery = devlogGallery(doc, spoiler.media, ui, baseUrl);
+    spoiler.media.forEach((media, index) => {
+      if (media.kind !== 'image') return;
+      const zoom = el(doc, 'a', undefined, 'spoiler__zoom');
+      zoom.href = new URL(media.src, baseUrl).href;
+      zoom.target = '_blank';
+      zoom.rel = 'noopener';
+      zoom.setAttribute('aria-label', media.caption ?? media.alt);
+      gallery.children[index].querySelector('.media-viewport').append(zoom);
+    });
+    content.append(gallery);
+    details.append(content);
+  }, { once: true });
+  return details;
+}
+
 function devlogSection(doc, project, ui, baseUrl, locale) {
   const block = section(doc, 'devlog', ui.devlogTitle, 'detail-section devlog');
   block.append(el(doc, 'p', ui.devlogIntro, 'devlog__intro'));
@@ -99,11 +130,8 @@ function devlogSection(doc, project, ui, baseUrl, locale) {
     meta.append(el(doc, 'span', `${ui.devlogEntry} ${String(project.devlog.length - index).padStart(2, '0')}`, 'devlog-entry__number'), time);
     item.append(meta, el(doc, 'h3', entry.title));
     paragraphList(doc, item, entry.body);
-    if (entry.media.length) {
-      const gallery = el(doc, 'div', undefined, 'devlog-entry__media');
-      for (const media of entry.media) gallery.append(createMedia(doc, media, ui, baseUrl));
-      item.append(gallery);
-    }
+    if (entry.media.length) item.append(devlogGallery(doc, entry.media, ui, baseUrl));
+    if (entry.spoiler) item.append(spoilerBlock(doc, entry.spoiler, ui, baseUrl));
     list.append(item);
   });
   block.append(list);

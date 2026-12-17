@@ -202,17 +202,28 @@ export function validateProfile(value) {
   return { template: value.template, name: value.name, nickname: value.nickname, role: value.role, intro: value.intro, about, skills, links, highlights, disciplines, education };
 }
 
+function validateSpoiler(value, label) {
+  record(value, label, ['title', 'warning', 'media'], ['body']);
+  return {
+    title: nonblank(value.title, `${label}.title`),
+    warning: nonblank(value.warning, `${label}.warning`),
+    body: Object.hasOwn(value, 'body') ? stringArray(value.body, `${label}.body`, true) : [],
+    media: validateMedia(value.media, `${label}.media`),
+  };
+}
+
 function validateDevlog(value, label) {
   if (!Array.isArray(value)) throw new Error(`${label} must be an array`);
   return value.map((entry, index) => {
     const path = `${label}[${index}]`;
-    record(entry, path, ['date', 'title', 'body'], ['media']);
+    record(entry, path, ['date', 'title', 'body'], ['media', 'spoiler']);
     if (typeof entry.date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(entry.date) || Number.isNaN(Date.parse(`${entry.date}T12:00:00Z`))) throw new Error(`${path}.date must be YYYY-MM-DD`);
     return {
       date: entry.date,
       title: nonblank(entry.title, `${path}.title`),
       body: stringArray(entry.body, `${path}.body`, true),
       media: Object.hasOwn(entry, 'media') ? validateMedia(entry.media, `${path}.media`) : [],
+      spoiler: Object.hasOwn(entry, 'spoiler') ? validateSpoiler(entry.spoiler, `${path}.spoiler`) : null,
     };
   }).sort((a, b) => b.date.localeCompare(a.date));
 }
