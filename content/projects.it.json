@@ -48,6 +48,43 @@
     ],
     "devlog": [
       {
+        "date": "2026-12-19",
+        "title": "Prima prova di palette",
+        "body": [
+          "Prima di passare al documento di level design ho iniziato a creare la palette di colori di Abscission, da usare per luci, pareti e environment.",
+          "Colori principali: una scala di azzurri e blu spenti, dal quasi bianco al blu notte.",
+          "Colori complementari: toni caldi, dal beige rosato al marrone scuro, in contrasto con i blu.",
+          "Colori pop per l'environment: una scala di viola spenti, per gli elementi che devono risaltare.",
+          "Per adesso è solo un test dei colori che vorrei usare: la palette è ancora da rifinire."
+        ],
+        "media": [
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/palette-principale.png",
+            "alt": "Palette principale di Abscission: dieci tonalità di azzurro e blu spento, dalla più chiara alla più scura",
+            "width": 1600,
+            "height": 1131,
+            "caption": "Colori principali."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/palette-complementare.png",
+            "alt": "Palette complementare di Abscission: nove tonalità calde, dal beige rosato al marrone scuro",
+            "width": 1600,
+            "height": 1131,
+            "caption": "Colori complementari."
+          },
+          {
+            "kind": "image",
+            "src": "assets/projects/abscission/palette-accento.png",
+            "alt": "Palette dei colori pop di Abscission: dieci tonalità di viola spento, dalla più chiara alla più scura",
+            "width": 1600,
+            "height": 1131,
+            "caption": "Colori pop per l'environment."
+          }
+        ]
+      },
+      {
         "date": "2026-12-16",
         "title": "Il primo documento: il one pager",
         "body": [
