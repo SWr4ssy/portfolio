@@ -52,7 +52,8 @@
         "title": "High vision aggiornato: il game loop",
         "body": [
           "Ho aggiornato l'high vision di Abscission: ora c'è anche il game loop, e ho rivisto diverse meccaniche.",
-          "Game loop: il gioco è diviso in giorni. Il giocatore esplora la casa, scopre gli oggetti della giornata e poi va a dormire. Se li ha trovati tutti passa al giorno dopo, altrimenti ripete lo stesso.",
+          "Game loop: il giocatore esplora la casa, attirato dagli eventi scriptati. Seguendoli scopre i ricordi di un parente e la sua malattia, risolvendo puzzle lungo il percorso. Alla fine del ricordo il parente lascia un carillon chiuso, che appare sull'altare e si apre con un altro puzzle. Poi si torna a esplorare.",
+          "Loop dei giorni: il gioco è diviso in giorni. Il giocatore esplora la casa, scopre gli oggetti della giornata e poi va a dormire. Se li ha trovati tutti passa al giorno dopo, altrimenti ripete lo stesso.",
           "Morte apparente: essere catturati dal nemico non significa morire, ma cedere alla paura. Il protagonista si risveglia sempre nello stesso luogo e la giornata ricomincia.",
           "Livello di ipocondria: la barra ora è invisibile. Il giocatore la percepisce solo dal battito cardiaco e dal respiro, che peggiorano mentre scopre le storie dei parenti. Al livello massimo deve raggiungere i carillon per non morire.",
           "Puzzle: fanno parte degli eventi scriptati che raccontano la storia dei parenti. Risolverli serve per proseguire.",
@@ -112,6 +113,14 @@
               "width": 1200,
               "height": 1553,
               "caption": "High vision aggiornato, pagina 6: i puzzle."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/game-loop.png",
+              "alt": "Schema del game loop di Abscission: esplora, scopri il ricordo del parente, fine ricordo, carillon con l'organo trovato, e di nuovo esplora",
+              "width": 1200,
+              "height": 1090,
+              "caption": "Il game loop di Abscission."
             }
           ]
         }

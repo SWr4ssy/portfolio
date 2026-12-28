@@ -52,7 +52,8 @@
         "title": "Updated high vision: the game loop",
         "body": [
           "I updated the high vision for Abscission: it now includes the game loop, and I revised several mechanics.",
-          "Game loop: the game is divided into days. The player explores the house, discovers the day's objects and then goes to sleep. If they found them all, they move on to the next day; otherwise they repeat the same one.",
+          "Game loop: the player explores the house, drawn in by the scripted events. By following them they uncover a relative's memories and illness, solving puzzles along the way. When the memory ends, the relative leaves behind a closed music box, which appears on the altar and is opened with another puzzle. Then the exploration starts again.",
+          "Loop of days: the game is divided into days. The player explores the house, discovers the day's objects and then goes to sleep. If they found them all, they move on to the next day; otherwise they repeat the same one.",
           "Apparent death: being caught by the enemy does not mean dying, but giving in to fear. The protagonist always wakes up in the same place and the day starts again.",
           "Hypochondria level: the bar is now invisible. The player only senses it through heartbeat and breathing, which get worse as they uncover the relatives' stories. At the maximum level they have to reach the music boxes to avoid dying.",
           "Puzzles: they are part of the scripted events that tell the relatives' stories. Solving them is needed to move forward.",
@@ -65,7 +66,8 @@
             "The document is in Italian: click a page to open it full size. These are the parts not covered in the summary above.",
             "Story: the phobia takes the form of one of the relatives. It guides the protagonist in the search for information, but turns hostile if they become too frightened.",
             "Music boxes: they are false helpers, which calm the protagonist for a moment without solving anything. The beneficial ones lower hypochondria less and less, attract the enemy and make things worse in the long run. The symptom ones, tied to the relatives' illnesses, lower it and stop the enemy from advancing. If the player does not open them all in time, the day repeats.",
-            "Ending: the player finds the diseased organs inside some of the music boxes, and understands that the solution is neither the constant search for information nor the abuse of substances to calm down."
+            "Ending: the player finds the diseased organs inside some of the music boxes, and understands that the solution is neither the constant search for information nor the abuse of substances to calm down.",
+            "Game loop: explore, discover the relative's memory, end of the memory, music box with the organ found, then back to exploring."
           ],
           "media": [
             {
@@ -115,6 +117,14 @@
               "width": 1200,
               "height": 1553,
               "caption": "Updated high vision, page 6: puzzles (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/game-loop.png",
+              "alt": "Abscission game loop diagram, in Italian: explore, discover the relative's memory, end of the memory, music box with the organ found, then explore again",
+              "width": 1200,
+              "height": 1090,
+              "caption": "The Abscission game loop (document in Italian)."
             }
           ]
         }
