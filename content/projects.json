@@ -48,41 +48,76 @@
     ],
     "devlog": [
       {
-        "date": "2026-12-19",
-        "title": "First palette test",
+        "date": "2026-12-28",
+        "title": "Updated high vision: the game loop",
         "body": [
-          "Before moving on to the level design document, I started building the colour palette for Abscission, to be used for lights, walls and environment.",
-          "Main colours: a range of muted light and dark blues, from near white to midnight blue.",
-          "Complementary colours: warm tones, from pinkish beige to dark brown, in contrast with the blues.",
-          "Pop colours for the environment: a range of muted purples, for the elements that need to stand out.",
-          "For now this is only a test of the colours I would like to use: the palette still needs refining."
+          "I updated the high vision for Abscission: it now includes the game loop, and I revised several mechanics.",
+          "Game loop: the game is divided into days. The player explores the house, discovers the day's objects and then goes to sleep. If they found them all, they move on to the next day; otherwise they repeat the same one.",
+          "Apparent death: being caught by the enemy does not mean dying, but giving in to fear. The protagonist always wakes up in the same place and the day starts again.",
+          "Hypochondria level: the bar is now invisible. The player only senses it through heartbeat and breathing, which get worse as they uncover the relatives' stories. At the maximum level they have to reach the music boxes to avoid dying.",
+          "Puzzles: they are part of the scripted events that tell the relatives' stories. Solving them is needed to move forward.",
+          "The loop of days replaces the chapters of the first version."
         ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/palette-principale.png",
-            "alt": "Abscission main palette: ten shades of muted blue, from lightest to darkest",
-            "width": 1600,
-            "height": 1131,
-            "caption": "Main colours."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/palette-complementare.png",
-            "alt": "Abscission complementary palette: nine warm shades, from pinkish beige to dark brown",
-            "width": 1600,
-            "height": 1131,
-            "caption": "Complementary colours."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/palette-accento.png",
-            "alt": "Abscission pop colour palette: ten shades of muted purple, from lightest to darkest",
-            "width": 1600,
-            "height": 1131,
-            "caption": "Pop colours for the environment."
-          }
-        ]
+        "spoiler": {
+          "title": "Spoiler warning: read the full updated high vision",
+          "warning": "The document reveals the ending, the true nature of the music boxes and other details about the puzzles of Abscission. Open it only if you want to know them before playing.",
+          "body": [
+            "The document is in Italian: click a page to open it full size. These are the parts not covered in the summary above.",
+            "Story: the phobia takes the form of one of the relatives. It guides the protagonist in the search for information, but turns hostile if they become too frightened.",
+            "Music boxes: they are false helpers, which calm the protagonist for a moment without solving anything. The beneficial ones lower hypochondria less and less, attract the enemy and make things worse in the long run. The symptom ones, tied to the relatives' illnesses, lower it and stop the enemy from advancing. If the player does not open them all in time, the day repeats.",
+            "Ending: the player finds the diseased organs inside some of the music boxes, and understands that the solution is neither the constant search for information nor the abuse of substances to calm down."
+          ],
+          "media": [
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-panoramica.png",
+              "alt": "Page 1 of the updated Abscission high vision, in Italian: concept and story",
+              "width": 1200,
+              "height": 1553,
+              "caption": "Updated high vision, page 1: concept and story (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-interazione.png",
+              "alt": "Page 2 of the updated Abscission high vision, in Italian: object interaction",
+              "width": 1200,
+              "height": 1553,
+              "caption": "Updated high vision, page 2: object interaction (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-loop.png",
+              "alt": "Page 3 of the updated Abscission high vision, in Italian: the loop of days",
+              "width": 1200,
+              "height": 1553,
+              "caption": "Updated high vision, page 3: the loop of days (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-carillon.png",
+              "alt": "Page 4 of the updated Abscission high vision, in Italian: music boxes",
+              "width": 1200,
+              "height": 1553,
+              "caption": "Updated high vision, page 4: music boxes (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-ipocondria.png",
+              "alt": "Page 5 of the updated Abscission high vision, in Italian: hypochondria level",
+              "width": 1200,
+              "height": 1553,
+              "caption": "Updated high vision, page 5: hypochondria level (document in Italian)."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-puzzle.png",
+              "alt": "Page 6 of the updated Abscission high vision, in Italian: puzzles",
+              "width": 1200,
+              "height": 1553,
+              "caption": "Updated high vision, page 6: puzzles (document in Italian)."
+            }
+          ]
+        }
       },
       {
         "date": "2026-12-16",
@@ -114,7 +149,8 @@
           "Interaction: objects around the house can be picked up, rotated and examined, and documents can be read. Some are decorative, others tell the story of the protagonist's family.",
           "Music boxes: they are the heart of the gameplay and are used to solve the puzzles. Opening one can calm the protagonist or make things worse, so every choice is a risk.",
           "Hypochondria level: it rises or falls depending on the music boxes opened, and heartbeat and breathing change with it. If it reaches the limit, the Entity kills the player.",
-          "This document is the starting point: the mechanics may change or be refined during development."
+          "This document is the starting point: the mechanics may change or be refined during development.",
+          "Update: on 28 December I published a new version of the document, with the game loop."
         ],
         "spoiler": {
           "title": "Spoiler warning: read the full high vision",

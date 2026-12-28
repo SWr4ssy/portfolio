@@ -48,41 +48,73 @@
     ],
     "devlog": [
       {
-        "date": "2026-12-19",
-        "title": "Prima prova di palette",
+        "date": "2026-12-28",
+        "title": "High vision aggiornato: il game loop",
         "body": [
-          "Prima di passare al documento di level design ho iniziato a creare la palette di colori di Abscission, da usare per luci, pareti e environment.",
-          "Colori principali: una scala di azzurri e blu spenti, dal quasi bianco al blu notte.",
-          "Colori complementari: toni caldi, dal beige rosato al marrone scuro, in contrasto con i blu.",
-          "Colori pop per l'environment: una scala di viola spenti, per gli elementi che devono risaltare.",
-          "Per adesso è solo un test dei colori che vorrei usare: la palette è ancora da rifinire."
+          "Ho aggiornato l'high vision di Abscission: ora c'è anche il game loop, e ho rivisto diverse meccaniche.",
+          "Game loop: il gioco è diviso in giorni. Il giocatore esplora la casa, scopre gli oggetti della giornata e poi va a dormire. Se li ha trovati tutti passa al giorno dopo, altrimenti ripete lo stesso.",
+          "Morte apparente: essere catturati dal nemico non significa morire, ma cedere alla paura. Il protagonista si risveglia sempre nello stesso luogo e la giornata ricomincia.",
+          "Livello di ipocondria: la barra ora è invisibile. Il giocatore la percepisce solo dal battito cardiaco e dal respiro, che peggiorano mentre scopre le storie dei parenti. Al livello massimo deve raggiungere i carillon per non morire.",
+          "Puzzle: fanno parte degli eventi scriptati che raccontano la storia dei parenti. Risolverli serve per proseguire.",
+          "Il loop dei giorni prende il posto dei capitoli della prima versione."
         ],
-        "media": [
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/palette-principale.png",
-            "alt": "Palette principale di Abscission: dieci tonalità di azzurro e blu spento, dalla più chiara alla più scura",
-            "width": 1600,
-            "height": 1131,
-            "caption": "Colori principali."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/palette-complementare.png",
-            "alt": "Palette complementare di Abscission: nove tonalità calde, dal beige rosato al marrone scuro",
-            "width": 1600,
-            "height": 1131,
-            "caption": "Colori complementari."
-          },
-          {
-            "kind": "image",
-            "src": "assets/projects/abscission/palette-accento.png",
-            "alt": "Palette dei colori pop di Abscission: dieci tonalità di viola spento, dalla più chiara alla più scura",
-            "width": 1600,
-            "height": 1131,
-            "caption": "Colori pop per l'environment."
-          }
-        ]
+        "spoiler": {
+          "title": "Attenzione spoiler: leggi il nuovo high vision completo",
+          "warning": "Il documento rivela il finale, la vera natura dei carillon e altri dettagli sui puzzle di Abscission. Apri solo se vuoi conoscerli prima di giocare.",
+          "body": [
+            "Clicca su una pagina per aprirla a dimensione intera."
+          ],
+          "media": [
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-panoramica.png",
+              "alt": "Pagina 1 dell'high vision aggiornato di Abscission: concept e narrativa",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision aggiornato, pagina 1: concept e narrativa."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-interazione.png",
+              "alt": "Pagina 2 dell'high vision aggiornato di Abscission: l'interazione con gli oggetti",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision aggiornato, pagina 2: l'interazione con gli oggetti."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-loop.png",
+              "alt": "Pagina 3 dell'high vision aggiornato di Abscission: il loop dei giorni",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision aggiornato, pagina 3: il loop dei giorni."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-carillon.png",
+              "alt": "Pagina 4 dell'high vision aggiornato di Abscission: i carillon",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision aggiornato, pagina 4: i carillon."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-ipocondria.png",
+              "alt": "Pagina 5 dell'high vision aggiornato di Abscission: il livello di ipocondria",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision aggiornato, pagina 5: il livello di ipocondria."
+            },
+            {
+              "kind": "image",
+              "src": "assets/projects/abscission/high-vision-v2-puzzle.png",
+              "alt": "Pagina 6 dell'high vision aggiornato di Abscission: i puzzle",
+              "width": 1200,
+              "height": 1553,
+              "caption": "High vision aggiornato, pagina 6: i puzzle."
+            }
+          ]
+        }
       },
       {
         "date": "2026-12-16",
@@ -114,7 +146,8 @@
           "Interazione: gli oggetti della casa si possono raccogliere, ruotare ed esaminare, e i documenti si possono leggere. Alcuni sono decorativi, altri raccontano la famiglia del protagonista.",
           "Carillon: sono il cuore del gameplay e servono a risolvere i puzzle. Aprirne uno può calmare il protagonista oppure peggiorare il suo stato, quindi ogni scelta è un rischio.",
           "Livello di ipocondria: sale o scende in base ai carillon aperti, e con lui cambiano il battito cardiaco e il respiro. Se arriva al limite, l'Entità uccide il giocatore.",
-          "Questo documento è la base di partenza: durante lo sviluppo le meccaniche potranno cambiare o essere perfezionate."
+          "Questo documento è la base di partenza: durante lo sviluppo le meccaniche potranno cambiare o essere perfezionate.",
+          "Aggiornamento: il 28 dicembre ho pubblicato una nuova versione del documento, con il game loop."
         ],
         "spoiler": {
           "title": "Attenzione spoiler: leggi l'high vision completo",
